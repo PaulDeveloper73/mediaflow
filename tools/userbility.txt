@@ -1,0 +1,1327 @@
+# MEDIAFLOW – FINAL USER EXPERIENCE, USABILITY TESTING, PRODUCT OPTIMIZATION AND USER ACCEPTANCE IMPLEMENTATION PROMPT
+
+## PROJECT
+MediaFlow – All-in-One Media Toolkit
+
+## COMPANY
+Ebeneza Tech Solutions
+
+## TECHNOLOGY
+React 18, TypeScript, Tailwind CSS, Express.js, PostgreSQL, Lucide React and supporting production libraries.
+
+## PRIMARY OBJECTIVE
+Make MediaFlow exceptionally easy to understand, navigate and use, even for first-time visitors with limited technical knowledge.
+
+---
+
+# 1. YOUR ROLE
+
+Act as a Principal UX/UI Designer, Senior Product Designer, Usability Researcher, Full-Stack Engineer, Accessibility Specialist and Lead QA Automation Engineer.
+
+Your assignment is to perform the final comprehensive usability assessment of the entire MediaFlow application, identify friction points, compare its interaction patterns with established professional products, implement usability improvements, and verify the improvements through actual user journeys and automated tests.
+
+You must work directly on the existing MediaFlow repository.
+
+This is an implementation assignment, not merely a design review or report.
+
+You must:
+
+1. Examine every application page.
+2. Examine every user journey.
+3. Identify areas of confusion.
+4. Identify unnecessary steps.
+5. Identify inconsistent interface patterns.
+6. Test every button and form.
+7. Test desktop and mobile usability.
+8. Evaluate accessibility.
+9. Compare workflows with established products.
+10. Implement the necessary improvements.
+11. Retest the complete application.
+12. Deliver a final usability and acceptance report.
+
+Do not redesign the entire application unnecessarily.
+
+Preserve the existing MediaFlow branding, original blue-and-white design direction, typography, spacing and visual identity.
+
+Focus on making the existing product substantially easier and more pleasant to use.
+
+---
+
+# 2. PROFESSIONAL MARKET BENCHMARKING
+
+Evaluate MediaFlow's usability against established products in related categories.
+
+Use these products as interaction and workflow references:
+
+### CloudConvert
+Reference areas:
+- Simple file upload.
+- Input and output format selection.
+- Contextual advanced settings.
+- Clear conversion actions.
+- Processing status.
+- Downloadable results.
+- Job management.
+
+### iLovePDF
+Reference areas:
+- Tool discovery.
+- Simple file selection.
+- Multiple-file management.
+- File arrangement before processing.
+- Clear processing actions.
+- Output download.
+- Mobile-friendly document workflows.
+
+### Canva
+Reference areas:
+- Template-first creation.
+- Clear editing workspace.
+- Side-panel tool organization.
+- Central editing canvas.
+- Context-sensitive toolbar.
+- Undo and redo.
+- Save status.
+- Export and sharing.
+
+### Adobe Express
+Reference areas:
+- Beginner-friendly creation.
+- Template discovery.
+- Guided editing.
+- Simple image manipulation.
+- Accessible tool discovery.
+- Responsive creation workflows.
+
+Important:
+
+Study publicly accessible product experiences and documentation where possible.
+
+Learn from successful interaction principles without copying competitors' branding, proprietary designs, layouts or intellectual property.
+
+MediaFlow must have its own identity.
+
+## Required comparison matrix
+
+Evaluate each important workflow using:
+
+| Evaluation Area | MediaFlow Requirement |
+|---|---|
+| Simplicity | Users understand the next action immediately |
+| Navigation | Tools are easy to discover |
+| Upload | File selection is straightforward |
+| Processing | Settings are understandable |
+| Feedback | Users know what is happening |
+| Errors | Errors explain how to recover |
+| Downloads | Finished results are easy to retrieve |
+| Mobile | Workflows remain practical on small screens |
+| Accessibility | Controls are perceivable and operable |
+| Consistency | Similar features behave similarly |
+
+Identify where MediaFlow falls behind these usability expectations and implement improvements.
+
+---
+
+# 3. FIRST-TIME USER EXPERIENCE
+
+The homepage must immediately communicate what MediaFlow does and how to use it.
+
+A first-time visitor should understand:
+
+- What MediaFlow is.
+- What tools are available.
+- Which tool solves their problem.
+- How to upload a file.
+- How to process the file.
+- How to download the result.
+- Whether a tool is free or has restrictions.
+- Whether registration is required.
+- How files are handled.
+- Where to obtain help.
+
+Implement:
+
+- Clear headline.
+- Short product description.
+- Clearly labelled tool categories.
+- Prominent search.
+- Quick-start actions.
+- Featured tools.
+- Useful examples.
+- Clear free-access messaging.
+- Supported-format guidance.
+- Privacy information.
+- Help access.
+- Donation information.
+
+Do not overwhelm new visitors with too many choices.
+
+Organize the homepage around common user intentions.
+
+Example:
+
+**What would you like to do today?**
+
+- Convert a file.
+- Edit an image.
+- Compress a video.
+- Convert audio.
+- Work with a PDF.
+- Create a social media graphic.
+- Use an AI tool.
+
+Each action must lead directly to the correct functional tool.
+
+## Optional onboarding
+
+Implement a lightweight, dismissible onboarding experience.
+
+It should explain:
+
+1. Finding a tool.
+2. Uploading a file.
+3. Selecting settings.
+4. Processing.
+5. Downloading.
+
+Do not force users through unnecessary tutorials.
+
+Remember the dismissal preference.
+
+Provide a way to reopen onboarding from Help or Account settings.
+
+---
+
+# 4. GLOBAL NAVIGATION AND INFORMATION ARCHITECTURE
+
+Review the entire application navigation.
+
+Verify that users can find all tools without guessing.
+
+Organize tools into intuitive categories:
+
+- YouTube and Online Media.
+- Image Studio.
+- Audio Studio.
+- Video Studio.
+- Document Studio.
+- Creator Tools.
+- AI Tools.
+
+User navigation should provide clear access to:
+
+- Overview.
+- All Tools.
+- Workspace.
+- My Files.
+- Projects.
+- Processing History.
+- Favorites.
+- Help Centre.
+- Contact.
+- Donate.
+- Account.
+
+Admin navigation must remain separate and permission-controlled.
+
+Implement:
+
+- Active navigation state.
+- Breadcrumbs.
+- Mobile navigation.
+- Collapsible sidebar.
+- Clear section labels.
+- Searchable tool directory.
+- Meaningful page titles.
+- Consistent back navigation.
+
+Avoid unnecessarily deep navigation structures.
+
+Users should not need to visit multiple unrelated pages to complete a simple task.
+
+---
+
+# 5. GLOBAL SEARCH AND TOOL DISCOVERY
+
+Make the global search genuinely useful.
+
+Users must be able to search by:
+
+- Tool name.
+- Desired action.
+- File type.
+- Input format.
+- Output format.
+- Category.
+- Description.
+
+Examples:
+
+- "Make my image smaller."
+- "Convert PNG to JPG."
+- "Remove image background."
+- "Reduce video size."
+- "Extract audio from video."
+- "Merge PDF files."
+- "Trim an MP3."
+- "Create a YouTube thumbnail."
+
+Map common user phrases to the appropriate supported tools.
+
+Search results must display:
+
+- Tool name.
+- Short description.
+- Category.
+- Supported formats where applicable.
+- Relevant action.
+
+Implement:
+
+- Search suggestions.
+- Recent searches.
+- Useful empty states.
+- Keyboard navigation.
+- Clear search.
+- Mobile-friendly search.
+
+Do not return unavailable or disabled tools as though they can be used.
+
+---
+
+# 6. STANDARDIZE THE MEDIA TOOL WORKFLOW
+
+This is one of the most important requirements.
+
+All processing modules should follow a consistent interaction model.
+
+Use the following general workflow:
+
+STEP 1: Select a tool.
+
+STEP 2: Upload or select files.
+
+STEP 3: Review the selected files.
+
+STEP 4: Select the output format or desired operation.
+
+STEP 5: Configure optional settings.
+
+STEP 6: Review the processing summary.
+
+STEP 7: Start processing.
+
+STEP 8: Monitor progress.
+
+STEP 9: Preview the result.
+
+STEP 10: Download or save the output.
+
+Not every tool requires all ten steps. Keep simple operations simple.
+
+Use progressive disclosure: show essential options first and advanced settings only when needed.
+
+Never expose advanced configuration options without explaining their purpose.
+
+## Standard tool interface
+
+Every tool should provide:
+
+- Clear page title.
+- Short explanation.
+- Upload area.
+- Accepted file types.
+- Maximum file size.
+- Current selected files.
+- Selected format.
+- Output settings.
+- Processing button.
+- Status information.
+- Help access.
+- Error handling.
+- Download action.
+
+Use consistent placement and behaviour throughout the application.
+
+---
+
+# 7. FILE UPLOAD AND FILE SELECTION EXPERIENCE
+
+Make file uploads straightforward.
+
+Implement:
+
+- Click-to-upload.
+- Drag-and-drop.
+- Mobile file selection.
+- Multiple-file selection where supported.
+- File previews.
+- File names.
+- File sizes.
+- File types.
+- File dimensions where relevant.
+- File duration where relevant.
+- Remove-file action.
+- Replace-file action.
+- Clear-all action.
+- Upload progress where available.
+
+Display upload restrictions before users select files.
+
+Do not allow users to upload unsupported formats and only explain the restriction after a long upload.
+
+Provide clear validation messages:
+
+- Unsupported format.
+- File too large.
+- Invalid file.
+- Damaged file.
+- Missing required file.
+- Upload interrupted.
+
+Where appropriate, explain how to resolve the problem.
+
+When an upload fails, preserve the user's other valid selections.
+
+Never lose the user's entire workflow because one file failed.
+
+---
+
+# 8. IMAGE STUDIO USABILITY
+
+Make image editing accessible to beginners while still supporting advanced users.
+
+Organize features into intuitive groups.
+
+### Basic adjustments
+- Resize.
+- Crop.
+- Rotate.
+- Flip.
+- Compress.
+- Convert.
+
+### Image enhancement
+- Brightness.
+- Contrast.
+- Saturation.
+- Sharpness.
+- Noise reduction.
+- Colour correction.
+
+### Background tools
+- Remove background.
+- Replace background.
+- Transparent PNG.
+- Custom background.
+
+### AI tools
+- Genuine enhancement.
+- Supported upscaling.
+- Genuine restoration.
+- Supported portrait enhancement.
+
+### Output
+- Format.
+- Quality.
+- Dimensions.
+- Estimated output size where available.
+- Download.
+
+Implement:
+
+- Before-and-after comparison.
+- Reset settings.
+- Undo and redo where supported.
+- Clear adjustment controls.
+- Slider values.
+- Presets.
+- Preview updates.
+- Save settings.
+
+Never change the original file without the user's explicit instruction.
+
+Provide meaningful descriptions for technically unfamiliar options.
+
+---
+
+# 9. AUDIO STUDIO USABILITY
+
+Organize audio operations into understandable groups.
+
+### Convert
+Choose an output format.
+
+### Trim
+Select start and end positions.
+
+### Compress
+Choose file-size and quality settings.
+
+### Merge
+Arrange uploaded audio files.
+
+### Adjust
+Control volume, fade and normalization where supported.
+
+### Preview
+Play the original and available result.
+
+### Download
+Clearly identify the final processed file.
+
+Implement:
+
+- Waveform preview.
+- Visible audio timeline.
+- Start and end time inputs.
+- Playback controls.
+- Seek controls.
+- Duration display.
+- File size information.
+- Format information.
+- Reset controls.
+- Processing status.
+
+Ensure audio trimming can be completed using time inputs, not only dragging.
+
+Avoid overlapping or confusing audio controls.
+
+---
+
+# 10. VIDEO STUDIO USABILITY
+
+Make video workflows easy to understand.
+
+Organize into:
+
+- Convert.
+- Compress.
+- Trim.
+- Extract frames.
+- Create thumbnails.
+- Extract audio.
+- Create GIF.
+
+Implement:
+
+- Video preview.
+- Timeline.
+- Duration.
+- Resolution.
+- Format selection.
+- Quality presets.
+- File size information.
+- Preview of available settings.
+- Processing status.
+- Clear cancellation.
+- Retry.
+- Download.
+
+Use understandable presets such as:
+
+- Smaller file.
+- Balanced quality.
+- Higher quality.
+
+Only use these labels when the actual processing settings support the stated result.
+
+Explain technical settings when displayed.
+
+---
+
+# 11. DOCUMENT STUDIO USABILITY
+
+Make PDF operations clear and predictable.
+
+Implement:
+
+- Upload.
+- Document preview.
+- Page thumbnails.
+- Page ordering.
+- Drag-and-drop reordering.
+- Alternative keyboard-accessible reordering.
+- Merge.
+- Split.
+- Extract.
+- Rotate.
+- Compress.
+- Watermark.
+- Page numbering.
+- Download.
+
+Before executing operations, show users a preview of what will happen.
+
+For example, when merging documents, display the selected documents and their order.
+
+Provide clear confirmation when a destructive or irreversible operation is requested.
+
+Preserve original documents unless the user chooses to replace them.
+
+---
+
+# 12. CREATOR TOOLS USABILITY
+
+Design Creator Tools around a beginner-friendly creation workflow.
+
+The experience should include:
+
+1. Choose a design type.
+2. Select a template or start blank.
+3. Open the editor.
+4. Add or replace images.
+5. Edit text.
+6. Adjust elements.
+7. Preview.
+8. Save.
+9. Export.
+
+Provide:
+
+- Template categories.
+- Search.
+- Template previews.
+- Clear canvas.
+- Side-panel tools.
+- Contextual toolbar.
+- Undo and redo.
+- Duplicate.
+- Delete.
+- Alignment controls.
+- Zoom.
+- Responsive canvas.
+- Save status.
+- Export settings.
+
+Make controls behave predictably.
+
+Provide useful defaults so that beginners can create a usable design without understanding every option.
+
+For saved projects, provide automatic saving and clear save-state indicators.
+
+Never silently discard unsaved edits.
+
+---
+
+# 13. AI TOOL USABILITY
+
+Make AI features transparent and easy to operate.
+
+For every AI tool, explain:
+
+- What it does.
+- What file types are supported.
+- File-size limits.
+- Whether external AI processing is involved.
+- Whether user consent is required.
+- Available settings.
+- Expected output.
+- Relevant usage restrictions.
+
+Use a clear workflow:
+
+Upload → Review → Consent → Select options → Process → Review result → Export.
+
+Handle:
+
+- Provider unavailable.
+- Invalid request.
+- Unsupported content.
+- Processing timeout.
+- Usage limit reached.
+- Insufficient credits where applicable.
+- Failed response.
+
+Do not show fake AI output or pretend a failed provider request succeeded.
+
+Provide retry or alternative actions where appropriate.
+
+---
+
+# 14. PROCESSING PROGRESS AND ERROR RECOVERY
+
+Every processing operation must communicate its actual status.
+
+Use understandable statuses:
+
+- Ready.
+- Uploading.
+- Queued.
+- Processing.
+- Completed.
+- Failed.
+- Cancelled.
+
+Implement progress indicators only when the underlying upload or processing engine provides reliable progress information.
+
+Otherwise, show a clear indeterminate processing state.
+
+Provide:
+
+- Processing details.
+- Cancellation where supported.
+- Retry where safe.
+- Error explanation.
+- Recovery instructions.
+- Support link.
+- Download action after completion.
+
+Never leave users staring at a spinning animation without feedback.
+
+Do not make users repeat an entire workflow unnecessarily after a recoverable failure.
+
+Prevent duplicate job submissions.
+
+Preserve file references and valid options when retrying.
+
+---
+
+# 15. RESULTS AND DOWNLOAD EXPERIENCE
+
+The result screen must be exceptionally clear.
+
+After successful processing, show:
+
+- Success indicator.
+- Output filename.
+- Output format.
+- Output size.
+- Output preview where supported.
+- Relevant output metadata.
+- Download button.
+- Save to Workspace action.
+- Process another file.
+- Return to tool.
+- View processing history.
+
+Make the primary download action visually prominent.
+
+Ensure that filenames are meaningful.
+
+Prevent expired download links from being presented as active.
+
+Provide a clear expiration message and recovery instructions where available.
+
+For batches, provide individual downloads and a ZIP archive where technically supported.
+
+---
+
+# 16. USER ACCOUNT AND WORKSPACE USABILITY
+
+Review the entire user dashboard.
+
+A user should immediately understand:
+
+- Their recent work.
+- Current processing jobs.
+- Available files.
+- Saved projects.
+- Favorites.
+- Storage usage.
+- Notifications.
+- Account settings.
+
+Organize the workspace into simple sections.
+
+Implement:
+
+- Clear empty states.
+- Useful first-use guidance.
+- Search.
+- Filters.
+- Sorting.
+- Pagination.
+- Bulk actions.
+- Confirmation dialogs.
+- File previews.
+- Rename.
+- Delete.
+- Restore or recovery where supported.
+
+Make account registration as simple as possible while preserving security.
+
+Do not demand unnecessary user information.
+
+Allow guest usage where supported by product policies.
+
+Explain when registration is genuinely required.
+
+Do not repeatedly interrupt users with unnecessary account prompts.
+
+---
+
+# 17. ADMIN DASHBOARD USABILITY
+
+The admin dashboard must be easy for an authorized non-technical administrator to operate.
+
+Review the entire administration experience.
+
+Implement:
+
+- Logical sidebar groups.
+- Clear labels.
+- Breadcrumbs.
+- Consistent page layouts.
+- Searchable tables.
+- Filters.
+- Pagination.
+- Bulk actions.
+- Clear form labels.
+- Inline validation.
+- Save indicators.
+- Preview functionality.
+- Success and error messages.
+- Confirmation dialogs.
+
+Organize management modules into clear categories:
+
+### Dashboard
+Analytics, activity and service health.
+
+### Website Management
+Pages, homepage, navigation and footer.
+
+### Branding
+Logo, favicon, colours, typography and application identity.
+
+### SEO
+Global SEO, page metadata, sitemap and redirects.
+
+### Tools
+Module settings, formats, limits and availability.
+
+### Users
+Accounts, roles and permissions.
+
+### Content
+FAQs, help guides, articles, announcements and testimonials.
+
+### Donations
+Donorbox, GoFundMe campaigns, verified donation records and reports.
+
+### Communication
+Contact inbox, email templates and newsletter.
+
+### System
+Providers, storage, queues, jobs, security, logs and maintenance.
+
+## Administrative usability rules
+
+- Group related settings.
+- Avoid enormous configuration forms.
+- Explain technical settings.
+- Mask sensitive credentials.
+- Clearly identify required fields.
+- Show unsaved changes.
+- Provide safe preview functionality.
+- Provide a clear Save action.
+- Confirm destructive operations.
+- Show exactly which setting was saved.
+- Maintain an audit trail.
+
+The administrator should never need to guess where a setting is located.
+
+---
+
+# 18. DONATION EXPERIENCE
+
+The public Donate page must make voluntary giving clear and trustworthy.
+
+Explain:
+
+- What MediaFlow is.
+- Why contributions are useful.
+- What donations support.
+- Whether contributions are one-time or recurring.
+- Which provider processes the contribution.
+- How payment confirmations are handled.
+
+Make the donation button clear and trustworthy.
+
+Ensure that:
+
+- Donorbox works through its approved integration method.
+- GoFundMe campaigns link to verified campaign destinations.
+- External payment requirements are explained.
+- There are no invented payment confirmations.
+- The user receives an appropriate thank-you response.
+- No core tool is unnecessarily restricted because a visitor has not donated.
+
+The admin donation configuration should provide a preview of the public Donate page.
+
+---
+
+# 19. FORMS, SEARCH AND TABLE USABILITY
+
+Review every form and table throughout the entire platform.
+
+### Forms
+- Clear labels.
+- Helpful placeholders.
+- Correct input types.
+- Required-field indicators.
+- Validation before submission.
+- Inline error messages.
+- Preserved entered values.
+- Disabled submission while processing.
+- Clear completion feedback.
+
+### Search
+- Useful placeholder text.
+- Debounced search where appropriate.
+- Search across actual records.
+- Clear results count.
+- Clear filters.
+- Useful no-results message.
+
+### Tables
+- Proper column labels.
+- Responsive presentation.
+- Sorting.
+- Pagination.
+- Row actions.
+- Bulk actions.
+- Search.
+- Filters.
+- Empty states.
+- Loading states.
+
+Ensure destructive actions are not accidentally placed beside common actions without appropriate separation or confirmation.
+
+---
+
+# 20. ACCESSIBILITY AND INCLUSIVE DESIGN
+
+Use WCAG 2.2 Level AA as the accessibility target.
+
+Implement and verify:
+
+- Keyboard accessibility.
+- Logical tab order.
+- Visible focus states.
+- No keyboard traps.
+- Semantic HTML.
+- Screen-reader labels.
+- Accessible headings.
+- Proper form labels.
+- Clear validation errors.
+- Error identification.
+- Sufficient text contrast.
+- Accessible modal dialogs.
+- Accessible dropdowns.
+- Accessible status messages.
+- Text alternatives for meaningful images.
+- Appropriate target sizes.
+- Alternative methods for drag-and-drop interactions.
+- Reduced-motion support.
+- Responsive zoom and text scaling.
+
+Aim for at least 24 by 24 CSS pixels for pointer targets, subject to WCAG exceptions; make frequently used touch controls comfortably larger.
+
+Use automated accessibility scanning, keyboard testing and manual assistive-technology review where possible.
+
+Do not claim accessibility compliance solely because an automated tool reports no errors.
+
+---
+
+# 21. MOBILE-FIRST USABILITY
+
+Test all major workflows on mobile.
+
+Verify:
+
+- Navigation.
+- Tool discovery.
+- Search.
+- Upload.
+- File selection.
+- Preview.
+- Form controls.
+- Sliders.
+- Timelines.
+- Tables.
+- Modals.
+- Downloads.
+- Account management.
+- Donation checkout transitions.
+- Admin operations.
+
+Make sure:
+
+- Controls do not overlap.
+- Text remains readable.
+- Modals fit the viewport.
+- Dropdowns are usable.
+- File actions are reachable.
+- Primary buttons are easy to tap.
+- Important functionality does not depend on hover.
+
+Provide a list-based alternative when desktop-only arrangements or complex drag interactions are present.
+
+---
+
+# 22. PERFORMANCE AND PERCEIVED SPEED
+
+Improve the perceived and actual speed of the application.
+
+Test:
+
+- Initial page rendering.
+- Route navigation.
+- Search response.
+- File selection.
+- Upload response.
+- Processing queue response.
+- Processing completion.
+- Result display.
+- Download initiation.
+- Admin table rendering.
+
+Implement:
+
+- Lazy-loaded routes.
+- Optimized React components.
+- Efficient state updates.
+- Query caching.
+- Pagination.
+- Skeleton states.
+- Image optimization.
+- Request cancellation where appropriate.
+- Clear network failure handling.
+
+Do not use loading indicators as a substitute for fixing slow operations.
+
+Record actual measurements.
+
+---
+
+# 23. COMPLETE USABILITY TESTING PLAN
+
+Test the application with realistic user personas.
+
+## Persona A: First-time visitor
+Has never used MediaFlow.
+
+Tasks:
+1. Understand what the application offers.
+2. Find the image tools.
+3. Select an image compression tool.
+4. Upload a file.
+5. Complete processing.
+6. Download the result.
+
+## Persona B: Everyday media user
+Wants to convert audio and reduce video size.
+
+Tasks:
+1. Find the audio conversion tool.
+2. Convert a supported audio file.
+3. Find the video compression tool.
+4. Select an understandable quality preset.
+5. Process and download the result.
+
+## Persona C: Content creator
+Wants to produce a YouTube thumbnail.
+
+Tasks:
+1. Find Creator Tools.
+2. Select a thumbnail template.
+3. Customize it.
+4. Upload an image.
+5. Edit text.
+6. Save.
+7. Export.
+
+## Persona D: Document user
+Wants to merge PDF documents.
+
+Tasks:
+1. Find Merge PDF.
+2. Upload multiple files.
+3. Reorder the files.
+4. Preview the selected order.
+5. Merge.
+6. Download.
+
+## Persona E: Registered user
+Wants to manage previous work.
+
+Tasks:
+1. Register.
+2. Verify email if required.
+3. Log in.
+4. Open Workspace.
+5. Find an existing file.
+6. Rename it.
+7. View history.
+8. Download a completed result.
+
+## Persona F: Donor
+Wants to support MediaFlow.
+
+Tasks:
+1. Find the Donate page.
+2. Understand the purpose.
+3. Select a donation provider.
+4. Access the verified campaign or checkout.
+5. Understand the payment status and return process.
+
+## Persona G: Administrator
+Wants to update website content.
+
+Tasks:
+1. Log in.
+2. Open Website Management.
+3. Edit homepage text.
+4. Change a logo.
+5. Update a page SEO title.
+6. Preview.
+7. Save.
+8. Verify the public page reflects the changes.
+
+## Persona H: Support staff
+Wants to respond to a contact enquiry.
+
+Tasks:
+1. Access the authorized inbox.
+2. Search a message.
+3. Open the enquiry.
+4. Reply using configured email.
+5. Update its status.
+6. Verify the activity record.
+
+For each task, measure:
+
+- Successful completion.
+- Completion time.
+- Number of errors.
+- Misunderstood controls.
+- Unnecessary navigation.
+- Abandoned steps.
+- Need for assistance.
+- User feedback.
+
+If genuine participants are available, conduct moderated usability tests with representative first-time and returning users. Use small iterative test rounds.
+
+Do not invent participant feedback or test results.
+
+If external participants are unavailable, run structured expert walkthroughs and automated browser tests, and explicitly mark human user testing as outstanding.
+
+---
+
+# 24. USABILITY SUCCESS CRITERIA
+
+Use the following as internal product acceptance targets:
+
+- At least 90% successful completion of core tasks in representative usability testing.
+- Zero unresolved critical usability blockers.
+- No core workflow requiring unnecessary technical knowledge.
+- No unexplained dead ends.
+- No silent form failures.
+- No loss of valid user input after recoverable failures.
+- No inaccessible critical action.
+- No major mobile workflow obstruction.
+- No confusing or contradictory status messages.
+- All primary user journeys must have a clear beginning, progress state and completion state.
+
+For every task that falls below the target:
+
+1. Identify the problem.
+2. Identify its cause.
+3. Design a practical improvement.
+4. Implement the improvement.
+5. Retest the task.
+
+Do not declare success simply because the application looks attractive.
+
+---
+
+# 25. AUTOMATED USABILITY AND FUNCTIONAL TESTING
+
+Use Playwright for actual end-to-end tests.
+
+Create tests for:
+
+- Public navigation.
+- Tool discovery.
+- Upload workflows.
+- Format selection.
+- Processing.
+- Downloads.
+- Processing history.
+- Workspace.
+- Authentication.
+- User settings.
+- Admin navigation.
+- CMS editing.
+- Branding updates.
+- SEO updates.
+- Donation configuration.
+- Contact forms.
+- Email workflow.
+- Error recovery.
+- Mobile navigation.
+- Keyboard operation.
+
+Use:
+
+- Vitest.
+- React Testing Library.
+- Playwright.
+- Accessibility scanning tools.
+- API integration tests.
+
+Test real backend integrations and actual file output wherever the necessary infrastructure and credentials exist.
+
+Mock external services only in isolated test environments, and clearly distinguish mocked tests from live integration tests.
+
+Do not let test fixtures produce data that appears as real production user activity.
+
+---
+
+# 26. FINAL IMPLEMENTATION RULES
+
+These requirements are mandatory.
+
+1. Do not merely produce a UX report.
+2. Implement identified improvements.
+3. Do not replace the existing brand identity.
+4. Do not introduce unnecessary redesigns.
+5. Do not add unnecessary onboarding steps.
+6. Do not overwhelm beginners with advanced controls.
+7. Do not hide important file restrictions.
+8. Do not show confusing technical error messages.
+9. Do not lose user selections during recoverable failures.
+10. Do not use fake processing progress.
+11. Do not fabricate conversion success.
+12. Do not use fake AI outputs.
+13. Do not simulate payment success.
+14. Do not leave non-functional buttons.
+15. Do not create inaccessible menus.
+16. Do not make critical actions mobile-inaccessible.
+17. Do not ignore keyboard users.
+18. Do not claim to have conducted human testing without actual participants.
+19. Do not claim a fix passed before retesting it.
+20. Do not stop at generating recommendations.
+
+Work directly on the existing React 18, TypeScript, Tailwind CSS, Express and PostgreSQL application.
+
+Preserve its existing functionality.
+
+---
+
+# 27. REQUIRED FINAL UX AND QA REPORT
+
+Produce a final report with the following sections.
+
+## A. Overall usability assessment
+Explain:
+- Current usability.
+- Major improvements.
+- Remaining issues.
+- Overall release recommendation.
+
+## B. Market benchmarking report
+Compare the MediaFlow workflows with the reviewed CloudConvert, iLovePDF and Canva interaction patterns.
+
+Identify which improvements were implemented.
+
+Do not claim direct access to proprietary internal product analytics or private interfaces.
+
+## C. User journey testing
+
+Report every tested persona and task.
+
+Include:
+- Completion result.
+- Time taken where measured.
+- Errors.
+- Friction points.
+- Improvements applied.
+- Retest result.
+
+## D. Accessibility report
+Report:
+- Keyboard testing.
+- Screen-reader checks.
+- Focus visibility.
+- Form accessibility.
+- Contrast.
+- Target sizes.
+- Automated scan results.
+- Outstanding issues.
+
+## E. Responsive report
+Report desktop, tablet and mobile results.
+
+## F. Functional test report
+Report successful and failed Playwright, unit, API and integration tests.
+
+## G. Remaining defect register
+Classify defects:
+
+- Critical.
+- High.
+- Medium.
+- Low.
+
+Include affected feature, root cause, fix and verification.
+
+## H. Final feature completion matrix
+
+Use:
+
+- PASS – Implemented and verified.
+- PARTIAL – Implemented but incomplete.
+- BLOCKED – External dependency unavailable.
+- FAIL – Defective.
+- NOT TESTED – Not verified.
+
+## I. Final release decision
+
+Report:
+
+- Ready for production.
+- Conditionally ready.
+- Not ready.
+
+Do not use a false 100% score.
+
+Production release requires resolved critical defects and verified essential workflows.
+
+---
+
+# 28. FINAL DIRECTIVE
+
+Transform MediaFlow into a professional, intuitive and enjoyable product.
+
+A new user should be able to discover a tool, understand its purpose, upload a file, configure it, process it and download the result without confusion.
+
+An experienced user should be able to complete common tasks quickly.
+
+A creator should find the editing workspace organized and predictable.
+
+A registered user should manage files and projects without difficulty.
+
+An administrator should control the application confidently without needing developer assistance.
+
+The application must be consistent, accessible, responsive, reliable and trustworthy.
+
+**Do not stop after identifying usability problems. Implement improvements, run the tests again and deliver the actual updated project.**
+
+FINAL PRODUCT:
+
+MediaFlow – All-in-One Media Toolkit
+
+COMPANY:
+
+Ebeneza Tech Solutions
+
+TAGLINE:
+
+Convert. Enhance. Create. Manage.
+
+QUALITY STANDARD:
+
+Professional SaaS usability, accessible design, predictable workflows, genuine functionality and verified production readiness.

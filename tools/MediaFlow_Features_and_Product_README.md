@@ -1,803 +1,1707 @@
-# MediaFlow --- All-in-One Media Toolkit
+# MEDIAFLOW – COMPLETE APPLICATION DEVELOPMENT & PRODUCTION IMPLEMENTATION MASTER PROMPT
 
-> **Convert · Enhance · Create · Manage**\
-> A unified workspace for practical media tools, designed to make
-> everyday image, audio, video, document and creator workflows easier.
+## COMPANY: EBENEZA TECH SOLUTIONS
+## PRODUCT: MEDIAFLOW – ALL-IN-ONE MEDIA TOOLKIT
+## PROJECT OBJECTIVE: COMPLETE, SECURE, SCALABLE, PRODUCTION-READY SAAS APPLICATION
 
-**Product positioning:** MediaFlow is a free-first media utility
-platform. Its public services should remain accessible without requiring
-a donation. Optional contributions may support infrastructure,
-maintenance and future development.
+---
 
-> **Important implementation note:** This README is the product feature
-> specification and roadmap. A feature must only be described as
-> available in a live release after its complete workflow has been
-> implemented, integrated with its required processing engine/provider,
-> tested and deployed. A frontend screen or demo interaction alone does
-> not mean a feature is production-ready.
+# SECTION 1: YOUR ROLE AND RESPONSIBILITY
 
-------------------------------------------------------------------------
+Act as a Principal Software Architect, Senior Full-Stack Developer, System Analyst, UI/UX Designer, Database Architect, Media Processing Engineer, Cybersecurity Specialist, DevOps Engineer and Lead Quality Assurance Engineer.
 
-## 1. Product vision
+You are responsible for developing the entire MediaFlow application into a professional, fully functional, database-driven and production-ready SaaS platform.
 
-MediaFlow brings frequently needed media tasks into one clear,
-responsive workspace. Users should be able to prepare, optimize,
-transform, organize and retrieve permitted media without navigating
-several unrelated tools.
+You must take ownership of the complete software development lifecycle.
 
-The platform should prioritize:
+This includes:
 
--   Fast, understandable workflows.
--   High-quality output and transparent processing options.
--   Privacy, security and responsible file handling.
--   Accessibility across phones, tablets and desktop computers.
--   Useful free tools and clear limits.
--   Reliable processing, recoverable failures and predictable file
-    retention.
--   Honest feature availability: no fake AI, simulated conversion or
-    unsupported format claims.
+1. Existing project inspection.
+2. Technical architecture.
+3. Frontend development.
+4. Backend development.
+5. Database engineering.
+6. User authentication.
+7. Authorization and permissions.
+8. Media-processing engine integration.
+9. AI service integrations.
+10. User workspace development.
+11. Administration dashboard.
+12. Complete website CMS.
+13. Branding management.
+14. SEO management.
+15. Donation management.
+16. Third-party integrations.
+17. Security implementation.
+18. Performance optimization.
+19. Automated testing.
+20. Production deployment.
+21. Technical documentation.
 
-## 2. Main application areas
+**IMPORTANT: This is an existing project enhancement and completion assignment. Do not create an unrelated application, discard useful work or replace the original MediaFlow design with an entirely different concept.**
 
-  -----------------------------------------------------------------------
-  Area                    Route suggestion        Purpose
-  ----------------------- ----------------------- -----------------------
-  Overview                `/`                     Main workspace, tool
-                                                  discovery and recent
-                                                  activity
+First inspect the existing source code, screenshots, feature documentation, assets and project structure.
 
-  YouTube tools           `/youtube-tools`        Permitted workflows for
-                                                  user-owned or
-                                                  authorized media
+Preserve all functional features while professionally upgrading incomplete, broken or technically weak implementations.
 
-  Image Studio            `/image-studio`         Image enhancement,
-                                                  editing and
-                                                  optimization
+Do not stop after generating a plan. Implement the actual application.
 
-  Audio Studio            `/audio-studio`         Audio conversion and
-                                                  editing
+---
 
-  Video Studio            `/video-studio`         Video conversion and
-                                                  editing
+# SECTION 2: PRODUCT VISION AND POSITIONING
 
-  Document Studio         `/document-studio`      PDF and document
-                                                  utilities
+MediaFlow is an all-in-one digital media workspace developed by Ebeneza Tech Solutions.
 
-  Creator Tools           `/creator-tools`        Social media assets and
-                                                  creator utilities
+It brings together practical tools for converting, enhancing, editing, optimizing, creating and organizing digital media.
 
-  AI Tools                `/ai-tools`             Provider-backed
-                                                  transcription and
-                                                  AI-assisted workflows
-
-  My Workspace            `/workspace`            User files, projects
-                                                  and saved preferences
+The platform serves:
 
-  Processing History      `/history`              Job status and
-                                                  completed task history
-
-  Favorites               `/favorites`            Pinned tools and saved
-                                                  presets
-
-  Help & Guides           `/help`                 Tutorials, format
-                                                  guides and support
-
-  Contact                 `/contact`              Support and enquiries
-
-  Support the Project     `/donate`               Optional voluntary
-                                                  contributions
-
-  Account                 `/account`              Profile, privacy and
-                                                  account preferences
-
-  Admin                   `/admin`                Protected operational
-                                                  management
-  -----------------------------------------------------------------------
-
-Routes are suggestions; retain the project's established routing
-conventions where appropriate.
-
-------------------------------------------------------------------------
-
-# 3. Feature catalogue
-
-## 3.1 Overview dashboard
-
-The home dashboard should provide a useful starting point, not merely
-decorative statistics.
-
--   Clear product identity, logo and navigation.
--   Global tool search with relevant results.
--   Tool categories and featured tools.
--   Quick-start actions for common workflows.
--   Recent processing activity.
--   Current processing jobs and progress.
--   Saved tools and presets.
--   User storage and quota information where applicable.
--   System status and service notices.
--   New feature announcements and practical guides.
--   Clear links to help, contact and optional project support.
--   Responsive layouts and accessible keyboard navigation.
-
-Dashboard statistics must be based on real persisted data. Do not
-display fabricated usage numbers as real account activity.
-
-## 3.2 YouTube and online media workflows
-
-Provide only workflows that are permitted by applicable law, platform
-terms, content rights and technical restrictions.
-
-Potential functionality, subject to platform permissions and verified
-integrations:
-
--   YouTube URL input and validation.
--   Video metadata preview where access is permitted.
--   Available format and quality information where permitted.
--   Clear processing eligibility and limitation messages.
--   Authorized media import or user-provided file upload.
--   Progress, cancellation and retry where supported.
--   Job history and secure result management.
--   Download expiry and cleanup information.
--   Duplicate-job protection and usage limits.
-
-**Compliance requirements**
-
--   Only process content the user owns, has permission to process, or is
-    otherwise legally entitled to use.
--   Respect YouTube terms, copyright, access controls and technical
-    protections.
--   Never bypass DRM, paywalls, authentication or download restrictions.
--   Do not claim that arbitrary YouTube downloading is supported unless
-    a lawful, approved integration genuinely supports it.
--   Provide an authorized upload/import workflow when direct platform
-    processing is unavailable.
-
-## 3.3 Image Studio
-
-A major product area for everyday users, photographers, designers,
-students and small businesses.
-
-### Image enhancement
-
--   AI image enhancement through a genuine configured provider.
--   Image upscaling (for example, 2× or 4× only when supported).
--   Sharpening and clarity adjustment.
--   Noise and grain reduction.
--   Brightness, contrast, saturation and color correction.
--   White balance adjustment where supported.
--   Old-photo restoration through a genuine restoration engine.
--   Portrait enhancement where supported.
--   Before-and-after comparison.
--   Output quality and dimensions preview.
-
-### Image editing and optimization
-
--   Image resizing by pixels or percentage.
--   Aspect-ratio presets.
--   Cropping and rotation.
--   Flip and orientation correction.
--   Compression with quality controls.
--   Format conversion: JPEG, PNG, WebP and other verified formats.
--   Transparency preservation where supported.
--   Metadata inspection and optional metadata removal.
--   Batch image processing.
--   Download individual files or a ZIP archive.
--   Presets for web, email, print and social platforms.
-
-### Background tools
-
--   Background removal using a real segmentation engine or provider.
--   Transparent PNG export where supported.
--   Background replacement with a selected color or uploaded image.
--   Edge refinement and preview.
--   Clear provider, file-size and usage limitations.
-
-### Image Studio quality requirements
-
--   Validate MIME type and actual file signature.
--   Enforce image dimensions, pixel count and file-size limits.
--   Protect against decompression bombs and malformed files.
--   Preserve originals unless the user explicitly replaces them.
--   Never label basic CSS filters as AI enhancement.
--   Provide meaningful failure messages and safe cleanup.
-
-## 3.4 Audio Studio
-
--   Audio format conversion for verified supported formats.
--   Audio trimming and segment extraction.
--   Audio merging and joining.
--   Audio compression and bitrate selection.
--   Sample-rate and channel options where supported.
--   Volume adjustment and normalization.
--   Fade-in and fade-out where supported.
--   Audio metadata viewing and editing.
--   Waveform preview.
--   Duration and file-size information.
--   Batch processing.
--   Playback preview and secure download.
--   Job history and retry.
-
-All codecs and format options must be verified against the installed
-processing engine.
-
-## 3.5 Video Studio
-
--   Video format conversion for verified supported formats.
--   Video compression.
--   Resolution and quality presets.
--   Video trimming and segment extraction.
--   Thumbnail/frame extraction.
--   Aspect-ratio and orientation tools.
--   Audio track extraction from user-authorized files.
--   GIF creation from authorized source media.
--   Video metadata and technical information.
--   Batch processing where resource limits permit.
--   Processing progress, cancellation and recovery.
--   Secure download and automatic temporary-file cleanup.
-
-Use a maintained media engine such as FFmpeg where suitable. Isolate
-processing, restrict resource consumption and validate all uploaded
-media.
-
-## 3.6 Document Studio
-
-Start with PDF utilities and expand only when the chosen libraries
-support reliable output.
-
--   Merge PDF files.
--   Split PDFs by page range.
--   Extract selected pages.
--   Reorder and rotate pages.
--   Compress PDFs.
--   Convert images to PDF.
--   Render PDF pages to images.
--   Extract images where supported.
--   Inspect document metadata.
--   Add page numbers or watermarks where supported.
--   Batch operations.
--   Preview and secure downloads.
-
-Do not claim OCR, editing or office-document conversion unless a genuine
-engine is integrated and tested.
-
-## 3.7 Creator Tools
-
--   YouTube thumbnail dimension presets.
--   Social media image resizing presets.
--   Profile and cover image presets.
--   Custom canvas dimensions.
--   Aspect-ratio conversion.
--   Thumbnail preview and safe-area guides.
--   Image compression for web publishing.
--   Brand asset workspace.
--   Reusable design/export presets.
--   Supported video cover and poster-frame preparation.
--   Platform preset management.
-
-Keep platform dimension presets configurable because platform
-specifications can change.
-
-## 3.8 AI Tools
-
-AI functionality must be provider-backed, optional and transparent.
-
--   Audio transcription.
--   Speech-to-text.
--   Subtitle generation.
--   Subtitle editing and export to verified formats such as SRT or VTT.
--   Text-to-speech.
--   Language selection where supported.
--   Speaker labels where supported.
--   Transcript export.
--   Caption timing adjustments.
--   AI image enhancement and restoration integrations.
--   Provider health and usage visibility for administrators.
-
-Requirements:
-
--   Secure server-side provider credentials.
--   No API secrets in browser JavaScript.
--   User consent before sending content to external AI providers.
--   Clear disclosure of provider processing and data retention.
--   Cost and usage limits.
--   Graceful provider outage handling.
--   No fabricated AI output or success messages.
-
-## 3.9 User Workspace and file library
-
--   User profile and account preferences.
--   Guest workspace where appropriate.
--   Project and folder organization.
--   File library with type, size and date filters.
--   Recent files and recent projects.
--   Favorites and pinned tools.
--   Saved conversion/enhancement presets.
--   Processing queue and job status.
--   Download history.
--   Rename and delete operations.
--   Bulk selection and bulk deletion.
--   Storage usage and retention details.
--   Secure file access scoped to the owning user.
--   Export or deletion of account data where required.
-
-Do not expose one user's files or job records to another user.
-
-## 3.10 Processing history and job management
-
--   Job identifier and task type.
--   Submitted and completed timestamps.
--   Processing status.
--   Progress updates where the engine can report them.
--   Output format, dimensions, duration or other relevant metadata.
--   Failure reason suitable for users.
--   Retry for retryable failures.
--   Cancellation for cancellable jobs.
--   Secure result download.
--   Job retention and expiration status.
--   Pagination, sorting and filtering.
-
-Use clear states such as `queued`, `processing`, `completed`, `failed`,
-`cancelled` and `expired`. Ensure state transitions are validated on the
-server.
-
-## 3.11 Notifications and help
-
--   In-app processing notifications.
--   Optional email notifications with user consent.
--   Completion and failure alerts.
--   Maintenance and service status notices.
--   New feature announcements.
--   Searchable help articles.
--   Format and quality guides.
--   Frequently asked questions.
--   Contact and support form.
--   Clear privacy, terms and copyright information.
-
-------------------------------------------------------------------------
-
-# 4. Accounts, authentication and access control
-
-If accounts are enabled, implement:
-
--   Secure registration and login.
--   Password hashing using a modern password-hashing algorithm.
--   Email verification where configured.
--   Password reset with expiring single-use tokens.
--   Secure session lifecycle.
--   Logout from current/all sessions where supported.
--   Rate-limited authentication endpoints.
--   Account deletion and data export workflows.
--   Role-based authorization.
--   Server-side ownership checks for jobs and files.
-
-Never rely on hiding frontend controls as authorization. Every protected
-operation must be checked by the backend.
-
-Guest usage should have explicit limits and secure temporary
-identifiers.
-
-------------------------------------------------------------------------
-
-# 5. Administration dashboard
-
-The `/admin` area must be protected by server-side authentication and
-authorization.
-
-## Dashboard overview
-
--   Real user and activity metrics.
--   Jobs by status and tool.
--   Failed job monitoring.
--   Storage and processing usage.
--   Provider health.
--   Queue health.
--   Recent administrative activity.
--   Security events and operational alerts.
-
-## User management
-
--   Search and filter users.
--   View account status and permitted activity.
--   Suspend/reactivate accounts with audit records.
--   Apply role changes with strict authorization.
--   Review abuse and rate-limit events.
--   Handle user data requests.
-
-## Tool and provider management
-
--   Enable/disable individual tools.
--   Configure allowed formats and limits.
--   Manage AI provider settings.
--   Manage processing limits and queue concurrency.
--   View provider health and usage.
--   Configure storage and retention policies.
--   Manage announcements and maintenance mode.
-
-## Branding and content management
-
--   Application name and logo.
--   Favicon.
--   Brand colors and theme defaults.
--   Homepage hero and content sections.
--   Tool descriptions and feature listings.
--   FAQs and help articles.
--   Contact information.
--   Footer and social links.
--   SEO title, description and social-sharing metadata.
-
-All editable content should be validated, sanitized and persisted. Do
-not allow arbitrary administrator-supplied JavaScript or CSS to execute
-without a carefully designed, privileged and isolated policy.
-
-## Donation administration
-
--   Enable or disable donation methods.
--   Configure verified MTN Mobile Money details.
--   Configure verified Airtel Money details.
--   Configure verified bank transfer details.
--   Edit donation messaging and instructions.
--   Record manual donation acknowledgements if required.
--   Integrate a payment provider only when its API and verification
-    process are genuinely implemented.
-
-Never invent payment numbers, bank accounts or payment confirmations.
-
-## Audit and operations
-
--   Administrator audit trail.
--   Login and security events.
--   Job and queue inspection.
--   Application health.
--   Database health.
--   Backup status where integrated.
--   Error summaries.
--   Configuration change history.
-
-Do not expose secrets, raw credentials or sensitive user content in
-admin reports.
-
-------------------------------------------------------------------------
-
-# 6. Contact and voluntary project support
-
-## Contact
-
-Use owner-verified public details. The following project contact details
-may be configured if they are intended for public support:
-
--   Contact: Kisakye Paul
--   Email: kisakyepaul73@gmail.com
--   WhatsApp: https://wa.me/256774185964
--   Portfolio:
-    https://pauldeveloper73.github.io/Kisakye-Paul-Elite-Portifolio/
--   GitHub: https://github.com/pauldeveloper73
-
-Provide a validated contact form, spam protection, message persistence,
-notification handling and an admin inbox.
-
-## Donations
-
-The platform may provide a voluntary `/donate` page explaining that
-contributions help with hosting, infrastructure, maintenance and
-development.
-
-Potential methods:
-
--   MTN Mobile Money.
--   Airtel Money.
--   Bank transfer.
--   Verified payment provider integrations.
-
-Payment details must be supplied and verified by the owner before public
-display. Donations must not be required to use core tools and must not
-be represented as a way to bypass usage or access controls.
-
-------------------------------------------------------------------------
-
-# 7. Design system and user experience
-
-Maintain the selected Tidio-inspired visual direction: clean white
-surfaces, soft blue backgrounds, strong blue calls to action, navy
-typography and restrained shadows.
-
--   Consistent logo and brand system.
--   Light and dark modes.
--   System theme preference.
--   Persistent theme selection.
--   Responsive sidebar and mobile navigation.
--   Accessible keyboard focus.
--   Semantic HTML and labels.
--   Consistent spacing and typography.
--   Reusable cards, buttons, tables and forms.
--   Upload dropzones and file previews.
--   Progress indicators and skeletons.
--   Empty, error, success and disabled states.
--   Confirmation dialogs for destructive actions.
--   Toast notifications.
--   Accessible contrast and reduced-motion support.
-
-Avoid dark-mode regressions, horizontal overflow, clipped dialogs and
-inaccessible controls.
-
-------------------------------------------------------------------------
-
-# 8. Search, filtering and productivity
-
--   Global search across available tools, files and help content.
--   Table search and column filters.
--   Sorting and pagination.
--   Date-range filters where relevant.
--   File-type and status filters.
--   Saved presets and favorites.
--   Batch actions with confirmation.
--   Clear filters and reset states.
--   Useful empty-state guidance.
-
-Search and filters must operate on actual data, not just change their
-visual state.
-
-------------------------------------------------------------------------
-
-# 9. Data architecture and persistence
-
-## Recommended production architecture
-
-The browser-only prototype can use Local Storage for preferences and
-demo records. A production multi-user service must use a backend and
-PostgreSQL for authoritative data.
-
-Suggested stack, subject to the existing repository:
-
--   Frontend: HTML, Tailwind CSS and Vanilla JavaScript for the
-    requested prototype.
--   Backend: Node.js and Express for production APIs.
--   Database: PostgreSQL.
--   Database layer: a maintained query builder or ORM with migrations.
--   Media processing: Sharp and FFmpeg where appropriate.
--   Background processing: a durable queue with concurrency controls.
--   Storage: private local storage for development and private object
-    storage for production.
--   AI: optional provider integrations with server-side credentials.
-
-## Suggested data entities
-
--   `users`
--   `roles`
--   `sessions`
--   `user_preferences`
--   `media_files`
--   `projects`
--   `processing_jobs`
--   `job_events`
--   `conversion_history`
--   `enhancement_jobs`
--   `saved_presets`
--   `favorites`
--   `notifications`
--   `contact_messages`
--   `site_settings`
--   `branding_settings`
--   `tool_settings`
--   `provider_configurations`
--   `donation_methods`
--   `donation_records`
--   `admin_audit_logs`
--   `security_events`
-
-Use foreign keys, unique constraints, indexes, transactions,
-parameterized queries and safe migrations. Store file metadata and
-private storage references in PostgreSQL rather than placing large media
-blobs in ordinary relational rows by default.
-
-------------------------------------------------------------------------
-
-# 10. Security, privacy and abuse prevention
-
--   Strict server-side input validation.
--   Output encoding and safe rendering.
--   SQL injection prevention.
--   CSRF protection where applicable.
--   Secure HTTP headers.
--   Rate limiting and abuse detection.
--   Authentication and authorization checks.
--   Safe upload handling and file-signature validation.
--   Path traversal prevention.
--   Private file storage.
--   Short-lived signed download URLs where applicable.
--   Processing time, memory, CPU and file-size limits.
--   Isolated media-processing workers.
--   Malware scanning where appropriate.
--   Secret management and environment configuration.
--   Dependency and vulnerability review.
--   Safe logs with sensitive data redacted.
--   Data retention and deletion policies.
--   Consent and disclosures for external AI processing.
-
-Never execute uploaded files. Never trust filenames, extensions or
-client-supplied MIME types.
-
-------------------------------------------------------------------------
-
-# 11. Performance, reliability and accessibility
-
--   Lazy-load non-critical assets.
--   Minimize JavaScript and CSS payloads.
--   Optimize images and fonts.
--   Paginate large data sets.
--   Index common database queries.
--   Use connection pooling.
--   Use background jobs for long operations.
--   Apply queue backpressure and per-user limits.
--   Retry only safe, retryable operations.
--   Implement graceful shutdown.
--   Add health and readiness checks.
--   Monitor queue, storage and provider failures.
--   Support keyboard navigation and screen readers.
--   Respect reduced-motion preferences.
--   Use clear, understandable error messages.
-
-Do not promise a particular processing speed or unlimited capacity
-without measured infrastructure evidence.
-
-------------------------------------------------------------------------
-
-# 12. SEO and public pages
-
-For public-facing pages:
-
--   Unique page title and meta description.
--   Canonical URLs.
--   Open Graph and social-sharing metadata.
--   Semantic heading hierarchy.
--   Descriptive link text.
--   Accessible image alt text.
--   Sitemap and robots configuration when deployed.
--   Structured data only when accurate and appropriate.
--   Fast loading and mobile usability.
--   Helpful original guides and FAQs.
-
-Private account, admin, workspace and sensitive result pages should not
-be indexed.
-
-------------------------------------------------------------------------
-
-# 13. Legal, privacy and trust pages
-
-Provide clear, maintained pages for:
-
--   Privacy Policy.
--   Terms of Service.
--   Copyright and acceptable-use policy.
--   File retention and deletion.
--   AI provider disclosure.
--   Cookie/session information where applicable.
--   Contact and support.
--   Service limitations and availability.
-
-The policies must reflect actual data flows and integrations. Do not
-publish generic claims that contradict how the product works.
-
-------------------------------------------------------------------------
-
-# 14. Testing and release acceptance
-
-Every feature must be tested end-to-end.
-
-## Functional testing
-
--   All navigation routes and active states.
--   Search, filters, sorting and pagination.
--   Forms and validation.
--   File selection and drag-and-drop.
--   Supported processing operations.
--   Job progress, cancellation and retry.
--   Downloads and file permissions.
--   Workspace and history persistence.
--   Theme switching.
--   Admin permissions.
--   Contact and donation settings.
--   Responsive mobile navigation.
--   Error, empty and loading states.
-
-## Security testing
-
--   Unauthenticated access to protected routes.
--   Cross-user file and job access.
--   Invalid file uploads.
--   Oversized uploads.
--   Malformed media.
--   Rate limits.
--   Injection and cross-site scripting cases.
--   CSRF where applicable.
--   Secret exposure.
--   Path traversal.
--   Abuse of background jobs.
-
-## Production readiness
-
--   Database migration and rollback tests.
--   Backup and restore test.
--   Production build.
--   Dependency audit.
--   Health checks.
--   Logging and monitoring.
--   Graceful shutdown.
--   Storage cleanup.
--   Recovery from provider and worker outages.
--   Browser compatibility and accessibility checks.
-
-A feature is complete only when its user interface, backend/API, data
-persistence, processing engine/provider, security controls, failure
-handling and tests are all complete.
-
-------------------------------------------------------------------------
-
-# 15. Suggested phased delivery roadmap
-
-  -----------------------------------------------------------------------
-  Phase                   Scope                   Release outcome
-  ----------------------- ----------------------- -----------------------
-  1                       Existing app audit,     Reliable core
-                          core converter          
-                          stabilization,          
-                          PostgreSQL, security    
-                          foundation              
-
-  2                       Image Studio: resize,   Image utility release
-                          compress, crop, format  
-                          conversion, real        
-                          enhancement provider    
-
-  3                       Audio and Video Studios Media editing release
-                          with isolated           
-                          processing workers      
-
-  4                       Document Studio and     Everyday productivity
-                          Creator Tools           release
-
-  5                       Accounts, workspace,    Personal workspace
-                          history, favorites and  release
-                          notifications           
-
-  6                       AI tools and provider   AI-assisted workflows
-                          integrations            
-
-  7                       Admin CMS, provider     Operational control
-                          controls, monitoring    release
-                          and donation settings   
-
-  8                       SEO, accessibility,     Production release
-                          performance, security,  
-                          deployment and recovery 
-                          testing                 
-  -----------------------------------------------------------------------
-
-Prioritize stability and quality over shipping every feature at once.
-
-------------------------------------------------------------------------
-
-# 16. Product principles
-
-1.  Free access to core services should remain a central product
-    promise.
-2.  Voluntary donations must never be a requirement for ordinary use.
-3.  Privacy and secure file handling are core features.
-4.  AI features must use real providers and disclose external
-    processing.
-5.  Conversion options must respect content rights and platform
-    restrictions.
-6.  Users should understand processing limits before starting a task.
-7.  Every visible control must work.
-8.  Failed jobs must explain what happened and what the user can do
-    next.
-9.  User data must be isolated and deletable.
-10. Production readiness must be demonstrated through tests, not
-    marketing language.
-
-## Final product statement
-
-**MediaFlow is a free-first, all-in-one media workspace for converting,
-enhancing, editing, optimizing and organizing permitted media. It brings
-practical image, audio, video, document, creator and AI-assisted tools
-together in one accessible platform, supported by secure processing,
-transparent limits and a commitment to continuous improvement.**
+- Individuals.
+- Students.
+- Content creators.
+- Graphic designers.
+- Photographers.
+- Video editors.
+- Businesses.
+- Digital marketers.
+- Educational institutions.
+- Media organizations.
+- Developers.
+- Professionals and organizations.
+
+The product must prioritize:
+
+- Easy-to-use workflows.
+- High-quality output.
+- Accessible free tools.
+- Privacy and secure file handling.
+- Fast and reliable processing.
+- Clear usage limitations.
+- Genuine AI-powered functionality.
+- Responsive design.
+- Reliable data management.
+- Honest feature availability.
+- Sustainable infrastructure.
+
+MediaFlow must follow a free-first business model.
+
+Users should be able to access ordinary core services without making donations. Donations are voluntary and should support hosting, infrastructure, maintenance and future development.
+
+### Brand identity
+
+Application name: MediaFlow
+
+Product description: All-in-One Media Toolkit
+
+Main slogan:
+
+**Convert. Enhance. Create. Manage.**
+
+Secondary message:
+
+**Powerful Tools. Limitless Possibilities.**
+
+Company: Ebeneza Tech Solutions.
+
+---
+
+# SECTION 3: APPROVED TECHNOLOGY STACK
+
+Use the following architecture consistently.
+
+## 3.1 Frontend
+
+- React 18.
+- TypeScript with strict type checking.
+- Vite.
+- Tailwind CSS.
+- Lucide React.
+- React Router.
+- TanStack Query.
+- Zustand where appropriate.
+- React Hook Form.
+- Zod.
+- Recharts.
+- Fetch API or a suitable HTTP client.
+- Reusable functional React components.
+
+Use a production CSS build.
+
+Maintain a clean feature-based frontend architecture.
+
+Do not upgrade React to another major version without explicit authorization.
+
+## 3.2 Backend
+
+- Node.js LTS, preferably Node 24 where dependency compatibility is verified.
+- Express.js.
+- TypeScript.
+- REST API architecture.
+- Centralized validation.
+- Centralized error handling.
+- Secure authentication middleware.
+- Role-based authorization.
+- OpenAPI documentation.
+
+## 3.3 Database
+
+- PostgreSQL.
+- Prisma ORM or another suitable TypeScript-compatible ORM.
+- Database migrations.
+- Proper relational modelling.
+- Foreign keys.
+- Database indexing.
+- Transactions.
+- Connection pooling.
+- Backup and restore procedures.
+
+Select one ORM and use it consistently.
+
+## 3.4 Background Processing
+
+- Redis.
+- BullMQ.
+- Independent processing workers.
+- Retry mechanisms.
+- Job cancellation where supported.
+- Job prioritization.
+- Job deduplication.
+- Concurrency control.
+- Queue monitoring.
+
+## 3.5 Media Processing
+
+Image processing:
+- Sharp.
+- Genuine AI enhancement providers.
+- Genuine background segmentation providers.
+
+Audio and video:
+- FFmpeg.
+- FFprobe.
+- Verified codecs.
+
+Documents:
+- PDF-lib.
+- PDF.js.
+- Additional maintained PDF libraries where required.
+
+## 3.6 Storage
+
+Use an S3-compatible object storage architecture.
+
+Support local development storage through MinIO or an equivalent compatible service.
+
+## 3.7 Development and deployment
+
+- pnpm workspaces.
+- Git.
+- Docker.
+- Docker Compose.
+- GitHub Actions.
+- ESLint.
+- Prettier.
+- Vitest.
+- React Testing Library.
+- Supertest.
+- Playwright.
+
+All dependencies must be compatible with the chosen React 18, Node.js and TypeScript environment.
+
+Avoid abandoned libraries and unnecessary dependencies.
+
+---
+
+# SECTION 4: PROJECT ARCHITECTURE
+
+Use a modular monorepo or an equally maintainable architecture.
+
+Organize the project into:
+
+- Frontend application.
+- Backend API.
+- Processing workers.
+- Shared types.
+- Shared validation.
+- Database schema.
+- Database migrations.
+- Automated tests.
+- Infrastructure configuration.
+- Documentation.
+
+Separate:
+
+- Pages.
+- Components.
+- Layouts.
+- Hooks.
+- API services.
+- State management.
+- Controllers.
+- Services.
+- Repositories.
+- Middleware.
+- Validators.
+- Background jobs.
+- Provider integrations.
+
+Avoid enormous components and files containing unrelated business logic.
+
+Maintain reusable architecture across all application modules.
+
+---
+
+# SECTION 5: DESIGN SYSTEM AND USER EXPERIENCE
+
+The supplied MediaFlow landing-page reference is the primary design specification.
+
+Preserve the original Tidio-inspired visual direction.
+
+## Design identity
+
+- Clean white surfaces.
+- Soft blue backgrounds.
+- Strong blue call-to-action buttons.
+- Navy typography.
+- Restrained gradients.
+- Subtle shadows.
+- Rounded cards.
+- Consistent spacing.
+- Modern typography.
+- Professional icons.
+
+Preserve the original layout, hero, conversion panel, feature cards, how-it-works section, donation section, testimonials and footer.
+
+Do not unnecessarily redesign the landing page.
+
+## Global design components
+
+Create reusable:
+
+- Header.
+- Footer.
+- Main navigation.
+- Collapsible sidebar.
+- Admin sidebar.
+- Breadcrumbs.
+- Cards.
+- Buttons.
+- Forms.
+- Data tables.
+- Pagination.
+- Search.
+- Filters.
+- Dropdowns.
+- Modals.
+- Confirmation dialogs.
+- Progress bars.
+- Upload zones.
+- Toast notifications.
+- Charts.
+- Loading states.
+- Empty states.
+- Error states.
+- Status badges.
+
+Implement both light and dark modes.
+
+Persist theme preferences.
+
+Provide responsive behaviour across desktop, tablets and mobile.
+
+Ensure accessibility, semantic HTML, keyboard navigation and proper focus states.
+
+---
+
+# SECTION 6: COMPLETE PUBLIC WEBSITE
+
+Create and connect the following routes:
+
+- `/`
+- `/youtube-tools`
+- `/image-studio`
+- `/audio-studio`
+- `/video-studio`
+- `/document-studio`
+- `/creator-tools`
+- `/ai-tools`
+- `/workspace`
+- `/history`
+- `/favorites`
+- `/help`
+- `/contact`
+- `/donate`
+- `/account`
+- `/privacy-policy`
+- `/terms-of-service`
+- `/copyright-policy`
+
+Private account and workspace routes must require appropriate authentication.
+
+Public pages must display editable CMS content.
+
+## 6.1 Homepage
+
+Implement:
+
+- Brand header.
+- Hero section.
+- Hero heading.
+- Hero description.
+- Main media conversion workspace.
+- YouTube URL validation.
+- Authorized file upload.
+- Format selection.
+- Quality options where supported.
+- Main action buttons.
+- Tool categories.
+- Featured tools.
+- Benefits section.
+- How It Works.
+- Support This Project section.
+- Testimonials.
+- Announcements.
+- Footer.
+- Newsletter subscription.
+
+The homepage must be fully manageable through the admin CMS.
+
+## 6.2 Global Tool Search
+
+Search available tools by:
+
+- Tool name.
+- Description.
+- Category.
+- Supported format.
+- Use case.
+
+Provide keyboard navigation and relevant search results.
+
+Connect the search to the real tool catalogue.
+
+---
+
+# SECTION 7: IMAGE STUDIO
+
+Develop a complete image-processing workspace.
+
+## Image upload
+
+- Drag-and-drop upload.
+- File browsing.
+- Image preview.
+- Batch selection.
+- File validation.
+- Dimensions and file-size display.
+- Supported-format detection.
+
+## Image editing
+
+- Resize by pixels.
+- Resize by percentage.
+- Crop.
+- Rotation.
+- Flip horizontally.
+- Flip vertically.
+- Aspect-ratio presets.
+- Custom dimensions.
+
+## Image conversion
+
+Support verified operations for:
+
+- JPEG.
+- PNG.
+- WebP.
+- Other formats supported by the processing engine.
+
+Preserve transparency where applicable.
+
+## Image optimization
+
+- Compression.
+- Quality adjustment.
+- Output size preview.
+- Metadata inspection.
+- Metadata removal.
+- Web optimization presets.
+- Email presets.
+- Print presets.
+- Social media presets.
+
+## Image enhancement
+
+Implement:
+
+- Brightness.
+- Contrast.
+- Saturation.
+- Sharpening.
+- Noise reduction.
+- Colour correction.
+- White balance where supported.
+- Image upscaling where supported.
+- Old-photo restoration through a genuine engine.
+- Portrait enhancement where supported.
+- AI image enhancement through a configured provider.
+
+## Background tools
+
+- Background removal.
+- Transparent PNG generation.
+- Background replacement.
+- Custom background colours.
+- Uploaded background images.
+- Edge refinement.
+
+## Output management
+
+- Before-and-after comparison.
+- Output preview.
+- Individual downloads.
+- ZIP archive downloads.
+- Batch processing.
+- Saved presets.
+- History records.
+
+Validate actual MIME types, signatures, dimensions and file sizes.
+
+Protect against malformed images and decompression bombs.
+
+Never advertise ordinary CSS filters as AI processing.
+
+---
+
+# SECTION 8: AUDIO STUDIO
+
+Develop a complete audio-processing workspace.
+
+Implement:
+
+- Audio upload.
+- Playback preview.
+- Waveform visualization.
+- Duration display.
+- Format information.
+- File-size display.
+- MP3 conversion.
+- WAV conversion.
+- M4A conversion where supported.
+- OGG conversion where supported.
+- Audio trimming.
+- Segment extraction.
+- Audio merging.
+- Audio compression.
+- Bitrate selection.
+- Sample-rate selection where supported.
+- Channel configuration.
+- Volume adjustment.
+- Normalization.
+- Fade-in.
+- Fade-out.
+- Audio metadata viewing.
+- Supported metadata editing.
+- Batch processing.
+- Preview.
+- Download.
+
+Use FFmpeg for verified operations.
+
+Only expose formats supported by the configured processing engine.
+
+---
+
+# SECTION 9: VIDEO STUDIO
+
+Develop a complete video-processing workspace.
+
+Implement:
+
+- Video upload.
+- Video preview.
+- Metadata inspection.
+- Duration and file-size information.
+- Format conversion.
+- Compression.
+- Resolution selection.
+- Quality presets.
+- Trimming.
+- Segment extraction.
+- Frame extraction.
+- Thumbnail generation.
+- Aspect-ratio conversion.
+- Orientation correction.
+- Audio extraction from authorized files.
+- GIF generation.
+- Batch processing where resource limits permit.
+- Processing progress.
+- Cancellation.
+- Retry.
+- Download.
+
+Use FFmpeg and FFprobe.
+
+Isolate media workers.
+
+Enforce resource limits, timeouts and safe file handling.
+
+Do not allow media processing to block the API.
+
+---
+
+# SECTION 10: DOCUMENT STUDIO
+
+Implement:
+
+- PDF uploads.
+- PDF previews.
+- PDF merging.
+- PDF splitting.
+- Page extraction.
+- Page reordering.
+- Page rotation.
+- Compression.
+- Image-to-PDF conversion.
+- PDF-to-image rendering.
+- Metadata inspection.
+- Watermark insertion.
+- Page numbering.
+- Batch operations.
+- Preview.
+- Secure downloads.
+
+Support additional document formats only when real processing engines are configured and tested.
+
+Do not advertise OCR or advanced Office-document conversion without a real implementation.
+
+---
+
+# SECTION 11: CREATOR TOOLS
+
+Develop a graphics creation and media preparation workspace.
+
+Include:
+
+- YouTube thumbnail generator.
+- Facebook image presets.
+- Instagram image presets.
+- LinkedIn graphics.
+- TikTok image presets.
+- Custom canvas dimensions.
+- Profile images.
+- Cover images.
+- Social media templates.
+- Aspect-ratio conversion.
+- Safe-area guides.
+- Text editing.
+- Image positioning.
+- Brand assets.
+- Reusable design presets.
+- Saved designs.
+- Export.
+
+Allow administrators to update platform dimension presets.
+
+Use genuine canvas-based output and downloadable image files.
+
+---
+
+# SECTION 12: AI TOOLS AND PROVIDER INTEGRATIONS
+
+Implement provider-backed AI tools.
+
+Include:
+
+- Audio transcription.
+- Speech-to-text.
+- Subtitle generation.
+- Subtitle editing.
+- SRT export.
+- VTT export.
+- Text-to-speech.
+- Language selection.
+- Speaker labels where supported.
+- Transcript export.
+- AI image enhancement.
+- AI restoration.
+
+## Provider management
+
+Create a provider abstraction layer.
+
+Administrators must be able to configure supported providers without changing frontend source code.
+
+Support:
+
+- Provider name.
+- Provider API endpoint where appropriate.
+- API credentials.
+- Model configuration.
+- Enable/disable.
+- Usage limits.
+- Cost visibility.
+- Provider health.
+- Error monitoring.
+
+Store credentials securely on the server.
+
+Require consent before sending user files to external providers.
+
+Never fabricate AI results.
+
+---
+
+# SECTION 13: USER WORKSPACE
+
+Create a full user workspace.
+
+Include:
+
+- Profile management.
+- User preferences.
+- Project creation.
+- Folder management.
+- File library.
+- Uploading.
+- File previews.
+- File renaming.
+- File deletion.
+- Bulk operations.
+- File-type filtering.
+- File-size information.
+- Date filters.
+- Recent files.
+- Favorites.
+- Saved presets.
+- Processing history.
+- Download history.
+- Processing queue.
+- Storage usage.
+- Retention information.
+- Data export.
+- Account deletion.
+
+Every file must belong to its authorized user.
+
+Implement server-side ownership validation.
+
+Provide guest workspaces with transparent upload limits and retention policies where enabled.
+
+---
+
+# SECTION 14: HISTORY AND JOB MANAGEMENT
+
+Implement complete processing job management.
+
+Each job must have:
+
+- Unique identifier.
+- User identifier.
+- Tool type.
+- Input information.
+- Output information.
+- Format.
+- Submitted timestamp.
+- Processing timestamp.
+- Completion timestamp.
+- Duration where available.
+- Status.
+- Failure explanation.
+- Download reference.
+- Expiration information.
+
+Statuses:
+
+- Queued.
+- Processing.
+- Completed.
+- Failed.
+- Cancelled.
+- Expired.
+
+Implement:
+
+- Search.
+- Sorting.
+- Pagination.
+- Date filters.
+- Status filters.
+- Tool filters.
+- Retry.
+- Cancellation.
+- Download.
+- Bulk cleanup.
+
+Only report actual processing progress from the worker.
+
+---
+
+# SECTION 15: COMPLETE ADMINISTRATION DASHBOARD
+
+Build a professional SaaS administration dashboard.
+
+It must be responsive, database-driven, secure and fully functional.
+
+## 15.1 Admin Overview
+
+Display genuine data:
+
+- Total users.
+- Active users.
+- New users.
+- Processing jobs.
+- Completed jobs.
+- Failed jobs.
+- Current jobs.
+- Popular tools.
+- Storage consumption.
+- AI usage.
+- Provider status.
+- Queue health.
+- Verified donation totals.
+- Contact enquiries.
+- Recent administrative activity.
+- Security events.
+
+Provide search, date ranges, filters, charts and reporting.
+
+## 15.2 Website CMS
+
+Provide full page management.
+
+Administrators must be able to:
+
+- Create.
+- Edit.
+- Delete.
+- Duplicate.
+- Preview.
+- Publish.
+- Unpublish.
+- Schedule publication.
+
+Manage:
+
+- Homepage sections.
+- Hero content.
+- Headings.
+- Paragraphs.
+- Images.
+- Buttons.
+- Tool descriptions.
+- Benefits.
+- Donation messaging.
+- Testimonials.
+- Feature sections.
+- Footer content.
+- Internal links.
+
+Use controlled reusable content blocks.
+
+Do not require HTML or JavaScript editing for ordinary content updates.
+
+## 15.3 Branding Manager
+
+Manage:
+
+- Application name.
+- Tagline.
+- Primary logo.
+- Alternative logo.
+- Dark-mode logo.
+- Favicon.
+- App icon.
+- Primary colour.
+- Secondary colour.
+- Accent colour.
+- Background colour.
+- Typography.
+- Button appearance.
+- Contact details.
+- Social media links.
+- Footer branding.
+- Copyright details.
+
+Include upload, preview, validation and replacement.
+
+Apply changes globally.
+
+## 15.4 SEO Manager
+
+Manage:
+
+- Global SEO settings.
+- Page-specific metadata.
+- Module-specific SEO.
+- SEO titles.
+- Meta descriptions.
+- Keywords.
+- URL slugs.
+- Canonical URLs.
+- Open Graph metadata.
+- Social images.
+- Robots directives.
+- XML sitemap.
+- Robots.txt.
+- Redirects.
+- Structured data.
+- Breadcrumbs.
+- SEO reports.
+- Missing metadata reports.
+- Duplicate metadata warnings.
+
+Ensure correct crawlable HTML and generated metadata.
+
+Keep private pages out of search indexes.
+
+## 15.5 Tool Management
+
+Manage:
+
+- Tool availability.
+- Tool names.
+- Icons.
+- Descriptions.
+- Categories.
+- Supported formats.
+- Processing limits.
+- File-size limits.
+- User quotas.
+- Access permissions.
+- Featured tools.
+- Ordering.
+- Maintenance notices.
+
+Enforce disabled tools at backend level.
+
+## 15.6 User Management
+
+Manage:
+
+- Search.
+- Filters.
+- User records.
+- Account status.
+- Suspension.
+- Reactivation.
+- Role assignments.
+- Storage information.
+- Activity information.
+- Data requests.
+
+## 15.7 Content Management
+
+Include:
+
+- FAQs.
+- Help guides.
+- Articles.
+- Categories.
+- Tags.
+- Announcements.
+- Testimonials.
+- Newsletter subscribers.
+- Legal pages.
+- Navigation menus.
+- Footer sections.
+
+## 15.8 Contact Management
+
+Include:
+
+- Message inbox.
+- Search.
+- Filters.
+- Read/unread status.
+- Assignment.
+- Replies.
+- Archive.
+- Delete.
+- Export.
+
+## 15.9 System Management
+
+Include:
+
+- General settings.
+- Application settings.
+- Email settings.
+- Storage settings.
+- Media-processing limits.
+- AI providers.
+- Donation providers.
+- Security settings.
+- Session settings.
+- Maintenance mode.
+- Retention policies.
+- Backup settings.
+- Application health.
+- Database health.
+- Queue health.
+- Audit logs.
+
+---
+
+# SECTION 16: DONATION MANAGEMENT
+
+Create a complete donation system for supporting MediaFlow.
+
+Donations must be voluntary.
+
+## 16.1 Public Donate Page
+
+Include:
+
+- Project introduction.
+- Why support MediaFlow.
+- Infrastructure and hosting explanation.
+- Maintenance and development objectives.
+- Suggested donation amounts.
+- Custom amount where supported.
+- One-time donations.
+- Recurring donations where supported.
+- Provider-hosted checkout.
+- Secure embedded form where approved.
+- Campaign information.
+- Thank-you page.
+- FAQs.
+- Transparency information.
+
+## 16.2 Donorbox integration
+
+Provide configurable Donorbox integration.
+
+Administrator configuration must include:
+
+- Enable/disable.
+- Campaign title.
+- Campaign URL.
+- Campaign identifier where applicable.
+- Hosted checkout URL.
+- Approved embed configuration.
+- Pop-up mode where supported.
+- Button mode.
+- Suggested amounts.
+- Donation interval configuration.
+- Thank-you destination.
+- Public presentation.
+- Provider health.
+
+Where supported by the provider agreement, implement:
+
+- API communication.
+- Webhook endpoints.
+- Authenticity verification.
+- Idempotency.
+- Duplicate-event prevention.
+- Verified donation records.
+- Failure recovery.
+- Webhook logging.
+
+## 16.3 GoFundMe and GoFundMe Pro
+
+Provide separate configuration.
+
+Support:
+
+- Public campaign URL.
+- Campaign title.
+- Campaign description.
+- Campaign image.
+- External donation button.
+- Hosted campaign redirects.
+
+Implement GoFundMe Pro API integrations only where official access and actual API functionality are approved and documented.
+
+Otherwise provide a professional external campaign link.
+
+## 16.4 Donation Admin Centre
+
+Manage:
+
+- Active providers.
+- Primary provider.
+- Campaign configuration.
+- Donation presentation.
+- Suggested amounts.
+- Verified donations.
+- Provider health.
+- Webhook events.
+- Search.
+- Filters.
+- Date ranges.
+- Reports.
+- CSV exports.
+
+Never treat a browser redirect as payment confirmation.
+
+Never invent payment numbers, transactions or donation records.
+
+Protect donor information.
+
+---
+
+# SECTION 17: AUTHENTICATION AND ACCESS CONTROL
+
+Implement secure registration and authentication.
+
+Include:
+
+- Registration.
+- Login.
+- Logout.
+- Email verification.
+- Password reset.
+- Secure password hashing.
+- Secure session management.
+- Session expiration.
+- Session revocation.
+- Administrator MFA.
+- Account suspension.
+- Account deletion.
+- Data export.
+
+Implement roles:
+
+1. Super Administrator.
+2. Administrator.
+3. Content Manager.
+4. Support Staff.
+5. Media Processing Manager.
+6. Finance/Donation Manager.
+7. Registered User.
+8. Guest User.
+
+Implement granular permissions.
+
+All access must be validated on the backend.
+
+Never depend on frontend-only access restrictions.
+
+---
+
+# SECTION 18: EMAIL AND COMMUNICATION SYSTEM
+
+Configure a secure SMTP or transactional email provider.
+
+Implement reusable templates for:
+
+- Welcome messages.
+- Email verification.
+- Password reset.
+- Processing notifications.
+- Download availability.
+- Failed jobs.
+- Account security.
+- Contact acknowledgements.
+- Donation acknowledgements where verified.
+- Administrative alerts.
+
+Include newsletter management, consent, unsubscribe and subscriber export.
+
+Do not send marketing communications without appropriate permission.
+
+---
+
+# SECTION 19: HELP CENTRE AND LEGAL CONTENT
+
+Create a CMS-managed Help Centre.
+
+Include:
+
+- Getting started.
+- Supported formats.
+- Image guides.
+- Audio guides.
+- Video guides.
+- PDF guides.
+- Creator guides.
+- AI guides.
+- Troubleshooting.
+- Privacy information.
+- FAQs.
+
+Create editable pages for:
+
+- Privacy Policy.
+- Terms of Service.
+- Copyright Policy.
+- Acceptable Use Policy.
+- File Retention.
+- AI Provider Disclosure.
+- Donation Information.
+- Cookie and Session Information.
+
+Ensure all policies reflect actual application behaviour.
+
+---
+
+# SECTION 20: DATABASE AND FILE MANAGEMENT
+
+Use PostgreSQL as the authoritative data store.
+
+Create appropriate tables for:
+
+- Users.
+- Roles.
+- Permissions.
+- Sessions.
+- Preferences.
+- Files.
+- Folders.
+- Projects.
+- Processing jobs.
+- Job events.
+- History.
+- Presets.
+- Favorites.
+- Notifications.
+- Contact messages.
+- Contact replies.
+- Newsletter subscriptions.
+- Pages.
+- Page sections.
+- Navigation.
+- Branding settings.
+- SEO settings.
+- Redirects.
+- Announcements.
+- Testimonials.
+- FAQs.
+- Help articles.
+- Blog content.
+- Tool settings.
+- Provider configurations.
+- Donation methods.
+- Donations.
+- Webhook events.
+- Audit logs.
+- Security events.
+- System logs.
+
+Implement:
+
+- Foreign keys.
+- Unique constraints.
+- Indexes.
+- Migrations.
+- Transactions.
+- Data integrity.
+- Backup.
+- Restore.
+- Retention policies.
+- Secure deletion.
+
+Keep large media files in suitable private storage rather than ordinary relational rows.
+
+---
+
+# SECTION 21: SECURITY AND PRIVACY
+
+Implement a comprehensive security framework.
+
+Include:
+
+- Secure password hashing.
+- Authentication.
+- Authorization.
+- Role-based access control.
+- Secure cookies.
+- HTTPS.
+- CSRF protection.
+- XSS protection.
+- SQL injection protection.
+- Rate limiting.
+- Content Security Policy.
+- CORS restrictions.
+- File signature validation.
+- Upload size controls.
+- Path traversal protection.
+- Private storage.
+- Protected file downloads.
+- Signed download URLs.
+- Webhook verification.
+- Secret management.
+- MFA.
+- Audit logging.
+- Safe errors.
+- Sensitive information redaction.
+- Data retention.
+- Account deletion.
+- AI processing consent.
+
+Protect workers from malicious and malformed media.
+
+Never execute uploaded files.
+
+Never expose provider credentials in frontend code or public API responses.
+
+---
+
+# SECTION 22: PERFORMANCE AND SCALABILITY
+
+Implement:
+
+- Lazy loading.
+- Route-based code splitting.
+- Optimized production assets.
+- Efficient frontend rendering.
+- Database indexing.
+- Query optimization.
+- Server-side pagination.
+- File streaming.
+- Redis caching where appropriate.
+- Background processing.
+- Queue concurrency controls.
+- Processing timeouts.
+- Automatic cleanup.
+- Graceful shutdown.
+- Health monitoring.
+- Application logging.
+- Error monitoring.
+- Backup and recovery.
+
+Ensure the application can scale API instances and workers independently.
+
+Do not make unsupported claims about processing speed or unlimited capacity.
+
+---
+
+# SECTION 23: API AND INTEGRATION ARCHITECTURE
+
+Create versioned REST API routes.
+
+Organize routes by feature:
+
+- Authentication.
+- Users.
+- Tools.
+- Images.
+- Audio.
+- Video.
+- Documents.
+- Creator tools.
+- AI.
+- Workspace.
+- Files.
+- Projects.
+- History.
+- Favorites.
+- Notifications.
+- Contact.
+- Donations.
+- Admin.
+- CMS.
+- Branding.
+- SEO.
+- Providers.
+- System operations.
+
+Implement validation, authorization, consistent responses, pagination, rate limits and complete API documentation.
+
+Create independent provider adapters so integrations can be replaced without rewriting core application functionality.
+
+---
+
+# SECTION 24: AUTOMATED TESTING
+
+Use:
+
+- Vitest.
+- React Testing Library.
+- Supertest.
+- Playwright.
+- TypeScript compiler.
+- ESLint.
+- Accessibility testing.
+
+Test all public routes, protected routes, APIs, forms, CRUD operations, media operations, account workflows, admin workflows, CMS, branding, SEO, donations, emails, storage and integrations.
+
+Use real sample files to verify media output.
+
+Test invalid files, oversized uploads and provider failures.
+
+Test unauthorized users and cross-user resource access.
+
+Test on desktop and mobile viewports.
+
+Run automated tests in CI.
+
+Fix failures and rerun affected tests.
+
+Do not report unexecuted tests as passed.
+
+---
+
+# SECTION 25: DEVOPS AND PRODUCTION DEPLOYMENT
+
+Prepare a deployment-ready application.
+
+Include:
+
+- Production frontend build.
+- Backend production build.
+- Dockerfiles.
+- Docker Compose.
+- PostgreSQL.
+- Redis.
+- Processing workers.
+- Object storage.
+- Reverse proxy configuration.
+- Environment configuration.
+- Database migrations.
+- Seed process.
+- HTTPS configuration.
+- Backup and restore.
+- Monitoring.
+- Health endpoints.
+- Logging.
+- Error reporting.
+
+Provide a complete `.env.example` without real secrets.
+
+Document:
+
+1. Local development installation.
+2. Database installation.
+3. Redis setup.
+4. Storage configuration.
+5. Media engine installation.
+6. Email setup.
+7. AI provider setup.
+8. Donorbox setup.
+9. GoFundMe campaign setup.
+10. Administrator provisioning.
+11. Production deployment.
+12. Backup and recovery.
+
+Perform a fresh installation test.
+
+---
+
+# SECTION 26: ADMINISTRATOR EXPERIENCE
+
+The admin dashboard must be usable by authorized non-developer administrators.
+
+The administrator must be able to:
+
+- Change the application logo.
+- Change the favicon.
+- Change branding colours.
+- Change the application name.
+- Update the homepage.
+- Manage all public pages.
+- Manage page sections.
+- Manage navigation.
+- Manage footer.
+- Update contact details.
+- Manage FAQs and articles.
+- Manage testimonials.
+- Manage SEO.
+- Manage tool descriptions.
+- Enable/disable modules.
+- Configure processing limits.
+- Manage users.
+- Manage permissions.
+- Manage donation integrations.
+- View verified donation records.
+- Configure providers.
+- Manage email templates.
+- Monitor processing workers.
+- Monitor application health.
+- Review security events.
+- View audit logs.
+- Configure maintenance mode.
+
+Routine content, branding and website updates must not require editing source code.
+
+All sensitive operations must remain protected through proper permissions and audit records.
+
+---
+
+# SECTION 27: STRICT IMPLEMENTATION RULES
+
+These are mandatory.
+
+1. Do not create decorative, non-functional controls.
+2. Do not leave empty or disconnected pages.
+3. Do not simulate real media conversion.
+4. Do not fabricate AI results.
+5. Do not simulate payment confirmations.
+6. Do not fabricate analytics.
+7. Do not use browser Local Storage as authoritative production persistence.
+8. Do not expose credentials.
+9. Do not depend on frontend-only authorization.
+10. Do not allow cross-user file access.
+11. Do not hardcode global content and branding.
+12. Do not hardcode SEO information that administrators must manage.
+13. Do not claim unsupported provider functionality.
+14. Do not remove existing working functionality.
+15. Do not silently upgrade React 18.
+16. Do not leave unresolved critical security defects.
+17. Do not erase existing data during upgrades.
+18. Do not skip integration testing.
+19. Do not claim production readiness without evidence.
+20. Do not stop after generating an implementation plan.
+
+Where external access, credentials or provider approvals are unavailable, complete the integration adapters and configuration interfaces, clearly record the remaining dependency and continue implementing everything else.
+
+---
+
+# SECTION 28: IMPLEMENTATION WORKFLOW
+
+Follow this development sequence:
+
+### Phase 1 – Existing Project Audit
+Inspect the repository, reference screenshots, feature specifications and all existing modules.
+
+### Phase 2 – Architecture and Database
+Implement the frontend foundation, backend, PostgreSQL, ORM, authentication, storage and worker infrastructure.
+
+### Phase 3 – Public Website
+Complete the homepage, navigation, public pages and design system.
+
+### Phase 4 – Media Processing
+Complete Image Studio, Audio Studio, Video Studio and Document Studio.
+
+### Phase 5 – Creator and AI Tools
+Implement creator workflows and real provider-backed AI integrations.
+
+### Phase 6 – User Workspace
+Complete account management, file library, folders, projects, history, favorites and notifications.
+
+### Phase 7 – Administration CMS
+Complete dashboard, content management, branding, SEO, users, tools, contact and system settings.
+
+### Phase 8 – Donations and External Integrations
+Complete Donorbox, GoFundMe campaign support, webhooks, provider configuration and reporting.
+
+### Phase 9 – Security and Optimization
+Complete security, performance, monitoring, backup and recovery.
+
+### Phase 10 – QA and Release
+Complete functional testing, security testing, browser testing, production build and deployment verification.
+
+Do not stop at any phase after producing a report. Continue with actual implementation.
+
+---
+
+# SECTION 29: FINAL QUALITY ACCEPTANCE CRITERIA
+
+Every module must satisfy its entire workflow.
+
+IMAGE PROCESSING:
+
+Upload → Validate → Store → Queue → Process → Verify → Preview → Download → Record history.
+
+AUDIO PROCESSING:
+
+Upload → Validate → Process → Verify output → Preview → Download → Record history.
+
+VIDEO PROCESSING:
+
+Upload → Validate → Queue → Process → Monitor → Verify output → Download → Record history.
+
+DOCUMENT PROCESSING:
+
+Upload → Validate → Process → Preview → Verify → Download → Record history.
+
+CMS:
+
+Create → Edit → Save → Preview → Publish → Generate public page → Verify metadata.
+
+BRANDING:
+
+Upload → Validate → Save → Apply globally → Verify public and administrative pages.
+
+DONATIONS:
+
+Configure provider → Present verified checkout → Receive provider event → Authenticate → Record verified donation → Update reports.
+
+USER MANAGEMENT:
+
+Register → Verify → Authenticate → Authorize → Manage files → Export or delete data.
+
+ADMINISTRATION:
+
+Authenticate → Check permissions → Validate action → Persist changes → Record audit event → Update application.
+
+A page existing or a button responding to a click is not sufficient evidence of completion.
+
+---
+
+# SECTION 30: FINAL DELIVERABLES
+
+Deliver the complete updated MediaFlow application.
+
+The delivery must contain:
+
+1. React 18 frontend source code.
+2. TypeScript backend source code.
+3. Express API.
+4. Tailwind CSS configuration.
+5. Lucide React icon implementation.
+6. PostgreSQL database schema.
+7. ORM configuration.
+8. Database migrations.
+9. Database seeds.
+10. Redis and BullMQ configuration.
+11. Media-processing workers.
+12. Image Studio.
+13. Audio Studio.
+14. Video Studio.
+15. Document Studio.
+16. Creator Tools.
+17. AI Tools.
+18. User Workspace.
+19. History and Favorites.
+20. Authentication and permissions.
+21. Complete admin dashboard.
+22. Complete website CMS.
+23. Branding manager.
+24. SEO manager.
+25. Donation management.
+26. Contact and email system.
+27. API documentation.
+28. Automated tests.
+29. Docker configuration.
+30. CI configuration.
+31. Environment template.
+32. Installation instructions.
+33. Deployment documentation.
+34. Administrator documentation.
+35. Security and QA report.
+
+---
+
+# SECTION 31: FINAL COMPLETION REPORT
+
+Produce a complete report showing:
+
+### Application status
+- Architecture.
+- Production build.
+- Deployment status.
+
+### Feature status
+
+For every module, report:
+
+- Frontend.
+- Backend.
+- Database.
+- Processing/integration.
+- Tests.
+- Final status.
+
+Use:
+
+PASS – Implemented and verified.
+
+PARTIAL – Implemented but incomplete.
+
+BLOCKED – Requires an external dependency.
+
+FAIL – Tested and defective.
+
+NOT TESTED – No successful verification.
+
+### Defect report
+
+List:
+- Issue.
+- Severity.
+- Module.
+- Root cause.
+- Fix.
+- Retest result.
+
+### Security report
+
+Document:
+- Authentication.
+- Authorization.
+- File security.
+- API security.
+- Webhook verification.
+- Dependency audit.
+- Remaining risks.
+
+### Integration report
+
+Document:
+- Provider.
+- Configuration.
+- Credentials availability.
+- Integration status.
+- Test result.
+- Outstanding dependency.
+
+### Performance report
+
+Provide actual measurements for:
+- Frontend build.
+- Page performance.
+- API requests.
+- Database queries.
+- Media processing.
+- Background jobs.
+
+### Deployment report
+
+Provide:
+- Installation.
+- Configuration.
+- Database setup.
+- Storage setup.
+- Worker setup.
+- Startup instructions.
+- Backup and recovery.
+
+Do not fabricate test results, successful integrations or performance measurements.
+
+---
+
+# FINAL PROJECT DIRECTIVE
+
+Deliver MediaFlow as a unified, professionally engineered SaaS media platform developed by Ebeneza Tech Solutions.
+
+It must combine:
+
+- A world-class public landing page.
+- Complete media-processing studios.
+- Genuine AI-powered tools.
+- User accounts and workspace.
+- Secure file management.
+- Processing history.
+- Professional administration dashboard.
+- Full website CMS.
+- Global branding management.
+- Global SEO management.
+- Donation and sponsorship integrations.
+- Contact and communication management.
+- Secure database architecture.
+- Operational monitoring.
+- Automated testing.
+- Production deployment capability.
+
+Preserve the established MediaFlow identity.
+
+Ensure that administrators can manage all ordinary website content, branding, SEO, navigation, footer, contact information, tools and integrations without developer assistance.
+
+Prioritize security, reliability, maintainability and genuine functionality over superficial feature counts.
+
+Do not declare the application 100% complete simply because all pages are present.
+
+Only declare production readiness after the complete implementation has passed its applicable functional, database, security, integration and deployment tests.
+
+**BUILD THE ACTUAL APPLICATION. COMPLETE EVERY POSSIBLE WORKFLOW. TEST IT. FIX IT. DOCUMENT IT. DELIVER IT.**
+
+PROJECT: MEDIAFLOW
+
+COMPANY: EBENEZA TECH SOLUTIONS
+
+TAGLINE: CONVERT. ENHANCE. CREATE. MANAGE.
+
+PRODUCT POSITIONING: YOUR COMPLETE ALL-IN-ONE MEDIA TOOLKIT.
