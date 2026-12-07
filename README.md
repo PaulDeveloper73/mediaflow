@@ -6,7 +6,7 @@ with verified official URLs and add the approved LICENSE file.
 -->
 
 <p align="center">
-  <img src="assets/mediaflow-github-banner.png" alt="MediaFlow — All-in-One Media Toolkit" width="100%">
+  <img src="assets/a_wide_clean_modern_tech_banner_hero_image_for.png alt="MediaFlow — All-in-One Media Toolkit" width="100%">
 </p>
 
 <h1 align="center">MediaFlow — All-in-One Media Toolkit</h1>
