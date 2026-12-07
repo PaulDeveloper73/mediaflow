@@ -6,7 +6,7 @@ with verified official URLs and add the approved LICENSE file.
 -->
 
 <p align="center">
-  <img src="assets/a_wide_clean_modern_tech_banner_hero_image_for.png alt="MediaFlow — All-in-One Media Toolkit" width="100%">
+  <img src="assets/a_wide_clean_modern_tech_banner_hero_image_for.png" alt="MediaFlow — All-in-One Media Toolkit" width="100%">
 </p>
 
 <h1 align="center">MediaFlow — All-in-One Media Toolkit</h1>
@@ -42,6 +42,12 @@ Instead of making users jump between unrelated websites and applications, MediaF
 The project follows a **free-first model**: ordinary core tools should remain accessible without requiring a donation. Voluntary contributions and sponsorships can help fund infrastructure, engineering, maintenance, security improvements and future development.
 
 > **Project status and transparency:** The current repository contains a browser-based prototype. It demonstrates the product interface and selected browser-native workflows. It is not yet a complete multi-user production service. Features that require a backend, dedicated processing engine, AI provider, payment account or external approval must not be treated as live until those integrations have been implemented and tested.
+
+## Live Project Preview
+
+<a href="https://pauldeveloper73.github.io/mediaflow/" target="_blank">
+  <strong>🚀 View Live Project</strong>
+</a>
 
 ## Why MediaFlow?
 
