@@ -1,0 +1,831 @@
+# MEDIAFLOW – FINAL PRODUCTION READINESS CHECKLIST & IMPLEMENTATION PROMPT
+
+## ROLE
+
+Act as a Principal Software Architect, Senior Full-Stack Developer, Cybersecurity Engineer, Database Administrator, DevOps Engineer and Lead QA Automation Engineer.
+
+Your assignment is to conduct the FINAL comprehensive production-readiness audit of the existing MediaFlow application.
+
+You are not being asked to create another design concept, produce a development plan or simply list recommendations.
+
+You must inspect the actual source code, test the implemented application, identify incomplete functionality, fix issues, implement missing features and verify the final results.
+
+The objective is to deliver a complete, secure, reliable and professionally maintainable production application.
+
+**Do not consider a feature complete because its interface exists. Verify the complete workflow from the user's action through the backend, database, processing engine or external provider and back to the user.**
+
+---
+
+# PART 1: PROJECT INTEGRITY AND SOURCE CODE AUDIT
+
+- [ ] Inspect the complete existing project structure.
+- [ ] Inspect every HTML, CSS and JavaScript file.
+- [ ] Inspect all backend modules and API routes.
+- [ ] Inspect database schemas and migrations.
+- [ ] Inspect authentication and authorization logic.
+- [ ] Inspect all external service integrations.
+- [ ] Identify duplicated code and unnecessary dependencies.
+- [ ] Identify missing files and broken imports.
+- [ ] Identify incomplete functions and placeholder implementations.
+- [ ] Identify hardcoded content that should be configurable.
+- [ ] Identify security vulnerabilities.
+- [ ] Identify performance bottlenecks.
+- [ ] Identify inaccessible or broken navigation routes.
+- [ ] Identify non-functional buttons, forms and menus.
+- [ ] Identify fake data presented as real application activity.
+- [ ] Fix all confirmed issues.
+
+Preserve existing useful functionality and the MediaFlow visual identity.
+
+Do not replace working functionality with simplified mockups.
+
+---
+
+# PART 2: DESIGN AND USER EXPERIENCE
+
+- [ ] Landing page matches the approved MediaFlow reference design.
+- [ ] Original blue, white and navy colour identity is preserved.
+- [ ] Logo and branding display correctly.
+- [ ] Header navigation works.
+- [ ] Mobile navigation works.
+- [ ] Hero section and tool conversion panel work.
+- [ ] All feature cards navigate correctly.
+- [ ] How It Works section is present.
+- [ ] Donation section works.
+- [ ] Testimonials display correctly.
+- [ ] Footer links work.
+- [ ] Light mode works.
+- [ ] Dark mode works.
+- [ ] Theme preference persists.
+- [ ] All forms have clear validation.
+- [ ] All buttons have proper hover, focus and disabled states.
+- [ ] All modals open, close and behave correctly.
+- [ ] All dropdowns work.
+- [ ] Toast notifications work.
+- [ ] Loading states work.
+- [ ] Empty states work.
+- [ ] Error states are understandable.
+- [ ] The application is responsive on desktop, tablet and mobile.
+- [ ] No horizontal overflow exists at supported screen sizes.
+- [ ] Keyboard navigation works.
+- [ ] Accessibility labels and focus indicators are implemented.
+- [ ] Reduced-motion preferences are respected.
+
+---
+
+# PART 3: PUBLIC PAGES AND CONTENT
+
+Verify every public route.
+
+- [ ] Home.
+- [ ] YouTube Tools.
+- [ ] Image Studio.
+- [ ] Audio Studio.
+- [ ] Video Studio.
+- [ ] Document Studio.
+- [ ] Creator Tools.
+- [ ] AI Tools.
+- [ ] Workspace.
+- [ ] Processing History.
+- [ ] Favorites.
+- [ ] Help Centre.
+- [ ] Contact.
+- [ ] Donate.
+- [ ] Account.
+- [ ] Privacy Policy.
+- [ ] Terms of Service.
+- [ ] Copyright and Acceptable Use.
+- [ ] File Retention Policy.
+- [ ] AI Provider Disclosure.
+- [ ] Donation Information.
+
+For each page:
+
+- [ ] Correct page title.
+- [ ] Correct URL.
+- [ ] Correct navigation state.
+- [ ] Working internal links.
+- [ ] Responsive layout.
+- [ ] Functional actions.
+- [ ] Appropriate metadata.
+- [ ] Proper loading and error handling.
+- [ ] No console errors.
+- [ ] No broken assets.
+
+Ensure every page retrieves its editable content from the CMS where applicable.
+
+---
+
+# PART 4: MEDIA PROCESSING MODULES
+
+Test actual files using real processing engines.
+
+## Image Studio
+
+- [ ] Upload images.
+- [ ] Validate uploaded files.
+- [ ] Resize images.
+- [ ] Crop images.
+- [ ] Rotate images.
+- [ ] Flip images.
+- [ ] Compress images.
+- [ ] Convert JPEG.
+- [ ] Convert PNG.
+- [ ] Convert WebP.
+- [ ] Adjust brightness.
+- [ ] Adjust contrast.
+- [ ] Adjust saturation.
+- [ ] Sharpen images.
+- [ ] Remove noise where supported.
+- [ ] Inspect metadata.
+- [ ] Remove metadata.
+- [ ] Process multiple images.
+- [ ] Compare before and after.
+- [ ] Download processed images.
+- [ ] Export ZIP archives.
+- [ ] Test actual AI enhancement provider.
+- [ ] Test genuine background removal.
+- [ ] Test failure and retry behaviour.
+
+## Audio Studio
+
+- [ ] Upload audio.
+- [ ] Preview audio.
+- [ ] Convert supported formats.
+- [ ] Trim audio.
+- [ ] Merge audio.
+- [ ] Compress audio.
+- [ ] Adjust bitrate.
+- [ ] Adjust volume.
+- [ ] Normalize audio.
+- [ ] Apply fade-in and fade-out.
+- [ ] Inspect metadata.
+- [ ] Process multiple files.
+- [ ] Download results.
+- [ ] Test unsupported files.
+- [ ] Test failed processing recovery.
+
+## Video Studio
+
+- [ ] Upload video.
+- [ ] Validate video.
+- [ ] Preview video.
+- [ ] Convert supported formats.
+- [ ] Compress video.
+- [ ] Adjust resolution.
+- [ ] Trim video.
+- [ ] Extract frames.
+- [ ] Create thumbnails.
+- [ ] Extract audio.
+- [ ] Create GIF files.
+- [ ] Inspect metadata.
+- [ ] Process supported batches.
+- [ ] Display genuine processing progress.
+- [ ] Cancel supported jobs.
+- [ ] Retry failed jobs.
+- [ ] Download results.
+
+## Document Studio
+
+- [ ] Upload PDF documents.
+- [ ] Preview PDFs.
+- [ ] Merge PDFs.
+- [ ] Split PDFs.
+- [ ] Extract pages.
+- [ ] Reorder pages.
+- [ ] Rotate pages.
+- [ ] Compress PDFs.
+- [ ] Convert images to PDF.
+- [ ] Render PDF pages to images.
+- [ ] Inspect metadata.
+- [ ] Add supported watermarks.
+- [ ] Add page numbers.
+- [ ] Download results.
+
+## Creator Tools
+
+- [ ] Create YouTube thumbnails.
+- [ ] Create social media graphics.
+- [ ] Apply platform dimension presets.
+- [ ] Create custom canvas sizes.
+- [ ] Edit text and graphics.
+- [ ] Upload brand assets.
+- [ ] Save designs.
+- [ ] Reopen saved designs.
+- [ ] Export designs.
+- [ ] Manage templates.
+
+## AI Tools
+
+- [ ] Verify provider configuration.
+- [ ] Verify API authentication.
+- [ ] Test transcription.
+- [ ] Test speech-to-text.
+- [ ] Test subtitle generation.
+- [ ] Test SRT export.
+- [ ] Test VTT export.
+- [ ] Test text-to-speech.
+- [ ] Test supported language selection.
+- [ ] Test provider outage handling.
+- [ ] Test usage limits.
+- [ ] Test user consent.
+- [ ] Verify credentials never appear in browser code or responses.
+
+**Acceptance rule:** Unsupported operations must be clearly identified. Do not mark them complete based on a demo screen or simulated response.
+
+---
+
+# PART 5: USER ACCOUNTS AND WORKSPACE
+
+- [ ] User registration works.
+- [ ] Login works.
+- [ ] Logout works.
+- [ ] Password hashing is secure.
+- [ ] Email verification works where configured.
+- [ ] Password reset works.
+- [ ] Account status is enforced.
+- [ ] Session expiration works.
+- [ ] Session revocation works.
+- [ ] Role-based permissions work.
+- [ ] Users cannot access another user's private files.
+- [ ] Users can update profiles.
+- [ ] Users can upload files.
+- [ ] Users can create folders.
+- [ ] Users can organize projects.
+- [ ] Users can rename files.
+- [ ] Users can delete files.
+- [ ] Users can perform bulk actions.
+- [ ] Users can search files.
+- [ ] Users can filter files.
+- [ ] Users can save favourites.
+- [ ] Users can save processing presets.
+- [ ] Users can view processing history.
+- [ ] Users can download completed jobs.
+- [ ] Users can export their data.
+- [ ] Users can request account deletion.
+- [ ] Storage limits are enforced.
+
+Test both normal and unauthorized access scenarios.
+
+---
+
+# PART 6: COMPLETE ADMINISTRATION DASHBOARD
+
+The administrator must have complete, professional and secure control of the application.
+
+## Admin dashboard
+
+- [ ] Dashboard statistics come from genuine database records.
+- [ ] User analytics work.
+- [ ] Processing analytics work.
+- [ ] Failed job monitoring works.
+- [ ] Storage statistics work.
+- [ ] AI usage information works.
+- [ ] Provider health monitoring works.
+- [ ] Donation statistics use verified records.
+- [ ] Recent activities display correctly.
+- [ ] Security alerts work.
+
+## Website CMS
+
+- [ ] Create pages.
+- [ ] Edit pages.
+- [ ] Delete pages.
+- [ ] Duplicate pages.
+- [ ] Publish pages.
+- [ ] Unpublish pages.
+- [ ] Schedule publication.
+- [ ] Manage content sections.
+- [ ] Upload featured images.
+- [ ] Preview pages.
+- [ ] Edit homepage content.
+- [ ] Manage page ordering.
+- [ ] Manage navigation menus.
+- [ ] Manage footer sections.
+
+Verify that changes become visible on the correct public pages.
+
+## Branding Manager
+
+- [ ] Edit application name.
+- [ ] Edit tagline.
+- [ ] Upload primary logo.
+- [ ] Upload alternative logo.
+- [ ] Configure dark-mode logo.
+- [ ] Upload favicon.
+- [ ] Configure brand colours.
+- [ ] Configure typography.
+- [ ] Edit footer branding.
+- [ ] Edit social media links.
+- [ ] Edit contact information.
+- [ ] Preview branding changes.
+- [ ] Persist branding changes.
+- [ ] Verify branding updates globally.
+
+## SEO Manager
+
+- [ ] Manage page titles.
+- [ ] Manage meta descriptions.
+- [ ] Manage focus keywords.
+- [ ] Manage URL slugs.
+- [ ] Manage canonical URLs.
+- [ ] Manage Open Graph metadata.
+- [ ] Manage social-sharing images.
+- [ ] Manage indexing directives.
+- [ ] Manage robots.txt.
+- [ ] Manage XML sitemap.
+- [ ] Manage redirects.
+- [ ] Manage structured data.
+- [ ] Preview search results.
+- [ ] Identify missing metadata.
+- [ ] Identify duplicate metadata.
+- [ ] Exclude private pages from indexing.
+
+Verify the actual generated page source and HTTP responses.
+
+## Tool Management
+
+- [ ] Enable tools.
+- [ ] Disable tools.
+- [ ] Edit tool names.
+- [ ] Edit tool descriptions.
+- [ ] Change tool icons.
+- [ ] Manage categories.
+- [ ] Manage formats.
+- [ ] Manage upload limits.
+- [ ] Manage quotas.
+- [ ] Manage access restrictions.
+- [ ] Manage featured tools.
+- [ ] Manage maintenance messages.
+
+Verify that disabled tools cannot process new jobs through the API.
+
+## Content Management
+
+- [ ] Manage FAQs.
+- [ ] Manage announcements.
+- [ ] Manage help articles.
+- [ ] Manage testimonials.
+- [ ] Manage blog posts.
+- [ ] Manage categories and tags.
+- [ ] Manage newsletter subscribers.
+- [ ] Manage footer links.
+- [ ] Manage contact information.
+
+## User Management
+
+- [ ] Search users.
+- [ ] Filter users.
+- [ ] View user records.
+- [ ] Suspend accounts.
+- [ ] Reactivate accounts.
+- [ ] Assign authorized roles.
+- [ ] Enforce permissions.
+- [ ] Review security events.
+- [ ] Process account data requests.
+
+## Contact Management
+
+- [ ] Receive contact submissions.
+- [ ] View messages.
+- [ ] Search messages.
+- [ ] Filter messages.
+- [ ] Assign support staff.
+- [ ] Reply through configured email.
+- [ ] Mark messages as read.
+- [ ] Archive messages.
+- [ ] Delete messages.
+- [ ] Export records.
+
+## System Settings
+
+- [ ] General settings.
+- [ ] Branding settings.
+- [ ] SEO settings.
+- [ ] Email settings.
+- [ ] Storage settings.
+- [ ] Upload limits.
+- [ ] Processing settings.
+- [ ] AI provider settings.
+- [ ] Donation provider settings.
+- [ ] Security settings.
+- [ ] Session settings.
+- [ ] Maintenance mode.
+- [ ] Backup configuration.
+- [ ] Retention policies.
+
+Every management page must save and retrieve real persisted data.
+
+---
+
+# PART 7: DONATION AND PAYMENT INTEGRATION
+
+This is a critical release requirement.
+
+## Public Donate Page
+
+- [ ] Donation introduction.
+- [ ] Donation purpose.
+- [ ] Hosting and maintenance explanation.
+- [ ] Suggested amounts.
+- [ ] Custom donation options where supported.
+- [ ] One-time contributions.
+- [ ] Recurring contributions where supported.
+- [ ] Secure provider-hosted checkout or approved embed.
+- [ ] Campaign information.
+- [ ] Thank-you page.
+- [ ] Donation status information.
+- [ ] Mobile-friendly donation experience.
+
+Ensure ordinary platform usage remains free and donations are voluntary.
+
+## Donorbox
+
+- [ ] Configure Donorbox campaign URL.
+- [ ] Configure campaign identification where available.
+- [ ] Configure hosted donation page.
+- [ ] Configure approved embed or pop-up mode.
+- [ ] Configure donation presentation.
+- [ ] Configure suggested amounts.
+- [ ] Configure return/thank-you destination.
+- [ ] Configure provider credentials securely if applicable.
+- [ ] Implement webhook endpoint.
+- [ ] Verify webhook authenticity.
+- [ ] Prevent duplicate events.
+- [ ] Record verified donations.
+- [ ] Handle failed webhook events.
+- [ ] Display provider integration status.
+- [ ] Test with provider-approved sandbox or test procedures where available.
+
+## GoFundMe / GoFundMe Pro
+
+- [ ] Configure campaign URL.
+- [ ] Configure campaign title.
+- [ ] Configure campaign description.
+- [ ] Configure campaign image.
+- [ ] Configure public donation button.
+- [ ] Support external campaign redirects.
+- [ ] Implement an API adapter only for approved and verified API access.
+- [ ] Test the supported integration.
+- [ ] Clearly indicate when only hosted campaign linking is configured.
+
+## Donation Administration
+
+- [ ] Enable/disable providers.
+- [ ] Select primary provider.
+- [ ] Preview Donate page.
+- [ ] Configure donation messaging.
+- [ ] Configure suggested amounts.
+- [ ] View verified donations.
+- [ ] Search donations.
+- [ ] Filter donations.
+- [ ] Apply date ranges.
+- [ ] Export reports.
+- [ ] Monitor webhook events.
+- [ ] View provider health.
+- [ ] Protect donor information.
+- [ ] Distinguish verified payments from manual acknowledgements.
+
+**Critical:** A successful redirect is not proof of payment. Only verified provider events or authenticated provider records can confirm a donation.
+
+---
+
+# PART 8: DATABASE AND DATA INTEGRITY
+
+- [ ] All required database tables exist.
+- [ ] Foreign keys are implemented.
+- [ ] Appropriate indexes exist.
+- [ ] Unique constraints are implemented.
+- [ ] Migrations run successfully.
+- [ ] Seed scripts work.
+- [ ] Transactions are used where appropriate.
+- [ ] Database connections are securely managed.
+- [ ] Search queries are efficient.
+- [ ] Pagination is implemented server-side where necessary.
+- [ ] Database errors are handled.
+- [ ] Backups can be generated.
+- [ ] Restore procedures have been tested.
+- [ ] Sensitive data is appropriately protected.
+- [ ] Large media files are stored outside ordinary relational rows.
+
+Test persistence across browser sessions and server restarts.
+
+---
+
+# PART 9: SECURITY AND PRIVACY
+
+Conduct a comprehensive security review.
+
+- [ ] Password hashing.
+- [ ] Secure sessions.
+- [ ] Secure cookies.
+- [ ] HTTPS enforcement.
+- [ ] CSRF protection.
+- [ ] XSS protection.
+- [ ] SQL injection protection.
+- [ ] Input validation.
+- [ ] Output encoding.
+- [ ] Rate limiting.
+- [ ] Secure HTTP headers.
+- [ ] File-signature verification.
+- [ ] File-size limits.
+- [ ] Upload validation.
+- [ ] Path traversal protection.
+- [ ] Private storage.
+- [ ] Protected downloads.
+- [ ] API authorization.
+- [ ] Webhook verification.
+- [ ] Secret management.
+- [ ] Administrator MFA.
+- [ ] Role and permission enforcement.
+- [ ] Security audit logs.
+- [ ] Safe error messages.
+- [ ] Sensitive information redaction.
+- [ ] Data retention and deletion.
+- [ ] Dependency vulnerability review.
+
+Attempt unauthorized operations to verify that security controls genuinely work.
+
+Do not claim security certification without an appropriate independent assessment.
+
+---
+
+# PART 10: PERFORMANCE AND RELIABILITY
+
+- [ ] Production CSS is optimized.
+- [ ] JavaScript is optimized.
+- [ ] Images are optimized.
+- [ ] Non-critical assets are lazy-loaded.
+- [ ] Database indexes are effective.
+- [ ] API endpoints use appropriate pagination.
+- [ ] File uploads are streamed where appropriate.
+- [ ] File downloads are efficient.
+- [ ] Queue concurrency is controlled.
+- [ ] Processing timeouts are enforced.
+- [ ] Processing failures are recoverable.
+- [ ] Temporary files are cleaned up.
+- [ ] Redis caching works where configured.
+- [ ] Health checks are available.
+- [ ] Logs are structured.
+- [ ] Errors are monitored.
+- [ ] Backup procedures work.
+- [ ] Recovery procedures work.
+- [ ] Graceful shutdown is implemented.
+
+Measure performance rather than making unsupported speed claims.
+
+---
+
+# PART 11: API AND THIRD-PARTY INTEGRATIONS
+
+- [ ] REST API documentation exists.
+- [ ] Request validation is enforced.
+- [ ] Response structures are consistent.
+- [ ] Authentication is enforced.
+- [ ] Authorization is enforced.
+- [ ] API errors are consistent.
+- [ ] Rate limits are active.
+- [ ] Provider timeouts are configured.
+- [ ] Provider failures are handled.
+- [ ] API credentials are stored securely.
+- [ ] Webhooks are authenticated.
+- [ ] Duplicate webhook events are handled.
+- [ ] Integration status is visible to administrators.
+
+Every external integration must have an actual test result.
+
+---
+
+# PART 12: TEST AUTOMATION AND BROWSER QA
+
+Use Playwright or an equivalent browser automation tool.
+
+Run tests on the actual application.
+
+Test the following:
+
+- [ ] Desktop homepage.
+- [ ] Mobile homepage.
+- [ ] Navigation.
+- [ ] All module pages.
+- [ ] Account registration.
+- [ ] Login.
+- [ ] Logout.
+- [ ] User dashboard.
+- [ ] Admin dashboard.
+- [ ] CRUD operations.
+- [ ] File upload.
+- [ ] Actual file processing.
+- [ ] Downloads.
+- [ ] Job history.
+- [ ] Search and filtering.
+- [ ] Sorting and pagination.
+- [ ] CMS publishing.
+- [ ] Branding updates.
+- [ ] SEO updates.
+- [ ] Donation configuration.
+- [ ] Donation provider test workflow.
+- [ ] Contact submission.
+- [ ] Email delivery.
+- [ ] Theme switching.
+- [ ] Unauthorized access attempts.
+- [ ] Responsive layouts.
+- [ ] Error and empty states.
+
+Run:
+
+- Unit tests.
+- Integration tests.
+- End-to-end tests.
+- API tests.
+- Accessibility checks.
+- Production build checks.
+- Dependency audits.
+
+Fix all reproducible critical and high-priority defects.
+
+Run the affected tests again after every significant fix.
+
+---
+
+# PART 13: PRODUCTION DEPLOYMENT
+
+- [ ] Production environment is documented.
+- [ ] .env.example is complete.
+- [ ] No actual secrets are committed.
+- [ ] Database migrations are ready.
+- [ ] Database seed process is documented.
+- [ ] Object storage is configured.
+- [ ] Processing workers are configured.
+- [ ] Redis is configured where required.
+- [ ] Email provider is configured.
+- [ ] Donation integration instructions are available.
+- [ ] Domain and HTTPS configuration are documented.
+- [ ] Production startup commands are documented.
+- [ ] Backup procedures are documented.
+- [ ] Restore procedures are documented.
+- [ ] Monitoring is documented.
+- [ ] Troubleshooting documentation exists.
+- [ ] Administrator setup instructions exist.
+- [ ] API documentation exists.
+
+Perform a clean-install test on a fresh environment.
+
+---
+
+# PART 14: FINAL RELEASE BLOCKERS
+
+Do not approve production release while any of the following remains unresolved:
+
+- [ ] A critical security vulnerability.
+- [ ] Broken authentication.
+- [ ] Broken authorization.
+- [ ] Cross-user private file access.
+- [ ] Exposed secrets.
+- [ ] Broken database migrations.
+- [ ] Data corruption.
+- [ ] Unauthenticated administrative operations.
+- [ ] Unverified payment confirmations.
+- [ ] Unauthorized processing of restricted content.
+- [ ] Major broken application routes.
+- [ ] Non-functional core advertised features.
+- [ ] Failed production build.
+- [ ] Unrecoverable processing failures.
+- [ ] Missing backup and recovery capability.
+
+Document any remaining external dependencies, such as API approvals, paid provider accounts, payment credentials or hosting infrastructure.
+
+Do not hide blockers to obtain a successful-looking report.
+
+---
+
+# PART 15: FINAL IMPLEMENTATION AND SIGN-OFF INSTRUCTIONS
+
+After completing the audit:
+
+1. Fix all issues you can resolve within the existing project.
+2. Implement all missing functionality that does not depend on unavailable external credentials or approvals.
+3. Replace fake processing and mock payment workflows with genuine integrations.
+4. Remove abandoned code and unnecessary dependencies.
+5. Re-run affected tests after fixing defects.
+6. Run the complete final test suite.
+7. Verify the production build.
+8. Verify the clean-install process.
+9. Review the completed source code for consistency and security.
+10. Produce the final project package.
+
+Do not stop after generating an audit report. The primary task is to fix the application.
+
+## REQUIRED FINAL DELIVERY REPORT
+
+Create a final report using this structure:
+
+### A. Project Status
+- Overall release status.
+- Current application architecture.
+- Production build status.
+- Deployment readiness.
+
+### B. Feature Completion Matrix
+
+For every module, report:
+
+| Module | UI | Backend | Database | Integration | Tests | Status |
+|---|---|---|---|---|---|---|
+| Home | | | | | | |
+| Image Studio | | | | | | |
+| Audio Studio | | | | | | |
+| Video Studio | | | | | | |
+| Document Studio | | | | | | |
+| Creator Tools | | | | | | |
+| AI Tools | | | | | | |
+| Workspace | | | | | | |
+| History | | | | | | |
+| User Accounts | | | | | | |
+| Admin CMS | | | | | | |
+| Branding | | | | | | |
+| SEO | | | | | | |
+| Donations | | | | | | |
+| Contact | | | | | | |
+| Security | | | | | | |
+| Deployment | | | | | | |
+
+Use these statuses only:
+
+- PASS – Implemented and verified.
+- PARTIAL – Implemented but missing required functionality.
+- BLOCKED – Requires external access, credentials, approval or infrastructure.
+- FAIL – Tested and found defective.
+- NOT TESTED – No successful verification has been performed.
+
+### C. Defect Register
+
+For each outstanding issue, report:
+- Issue.
+- Severity.
+- Affected module.
+- Cause.
+- Fix applied or required.
+- Verification result.
+
+### D. Security Report
+
+Report:
+- Authentication tests.
+- Authorization tests.
+- File security tests.
+- API security tests.
+- Webhook tests.
+- Dependency audit.
+- Remaining risks.
+
+### E. Performance Report
+
+Report measured:
+- Build results.
+- Page performance.
+- API response measurements.
+- Media processing tests.
+- Database query performance.
+- Queue performance.
+
+Do not invent performance results.
+
+### F. External Integration Status
+
+For each external provider, report:
+- Provider.
+- Integration method.
+- Configuration status.
+- Credential availability.
+- Test result.
+- Outstanding requirements.
+
+### G. Production Deployment Guide
+
+Provide all installation, configuration, environment, database, storage and startup instructions.
+
+### H. Final Project Files
+
+Deliver:
+- Complete updated source code.
+- Database migrations.
+- Database seed files.
+- Environment template.
+- Automated tests.
+- Production configuration.
+- Documentation.
+- Deployment instructions.
+- Final QA report.
+
+## FINAL RELEASE RULE
+
+A 100% completion score must never be assumed or awarded automatically.
+
+Only mark an individual item PASS when the actual implementation has been inspected and the relevant test has passed.
+
+A module with missing backend processing, database persistence, security controls or required provider integration must not be labelled fully production-ready.
+
+The application may be declared production-ready only when all critical release gates have passed and outstanding external dependencies have been clearly disclosed.
+
+**Your final responsibility is to leave MediaFlow in the best verified operational state possible, not simply to tell me what should be done next.**

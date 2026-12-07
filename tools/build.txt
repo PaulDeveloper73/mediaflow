@@ -1,0 +1,1386 @@
+# MASTER PROMPT: MEDIAFLOW – COMPLETE PRODUCTION-READY APPLICATION DEVELOPMENT
+
+## ROLE AND RESPONSIBILITY
+
+Act as a Senior System Architect, System Analyst, UI/UX Designer, Full-Stack Software Engineer, DevOps Engineer, Database Architect, Cybersecurity Specialist and QA Automation Engineer.
+
+Your responsibility is to transform the existing **MediaFlow – All-in-One Media Toolkit** project into a fully functional, secure, scalable, professional, production-ready media platform.
+
+This is an enhancement of an existing application, not a request to create an unrelated application or a new visual concept.
+
+You must first inspect the entire existing project, understand its architecture, review its current features, identify incomplete functionality and technical weaknesses, and then upgrade the application systematically.
+
+The existing landing-page reference image and the MediaFlow product README are the primary design and functional specifications.
+
+Do not discard existing working functionality or unnecessarily redesign the interface.
+
+---
+
+# 1. CORE PROJECT OBJECTIVE
+
+Develop MediaFlow into a complete online media workspace where users can:
+
+- Convert and optimize images.
+- Enhance and edit images.
+- Process audio files.
+- Convert, compress and edit videos.
+- Work with PDF documents.
+- Create thumbnails and social media graphics.
+- Use genuine AI-powered media tools.
+- Organize files and projects.
+- Track processing jobs.
+- Save favourite tools and processing presets.
+- Access processing history.
+- Manage personal account settings.
+- Access help, tutorials and support.
+- Make voluntary donations to support the platform.
+
+The platform must also have a comprehensive, secure administrative dashboard through which an authorized administrator can manage virtually every aspect of the application without editing source code.
+
+**Every advertised feature must have a complete working workflow. Do not present frontend mockups, fake processing, simulated AI responses or fabricated payment confirmations as completed functionality.**
+
+---
+
+# 2. TECHNOLOGY AND APPLICATION ARCHITECTURE
+
+Preserve the existing frontend technologies while upgrading the application to a proper production architecture.
+
+## Frontend
+
+- HTML5
+- Tailwind CSS
+- Vanilla JavaScript (ES6+)
+- Reusable JavaScript modules
+- Fetch API
+- Responsive CSS
+- Lucide icons or a consistent lightweight icon system
+
+Use a proper Tailwind production build rather than relying on a development CDN.
+
+Preserve the original MediaFlow design identity.
+
+## Backend
+
+Implement:
+
+- Node.js
+- Express.js
+- RESTful API architecture
+- PostgreSQL database
+- Redis for job queues and caching where necessary
+- BullMQ or an equivalent reliable background processing queue.
+- Secure server-side file handling.
+- WebSocket or Server-Sent Events for genuine processing progress.
+
+## Processing engines
+
+Integrate appropriate, maintained processing libraries:
+
+- Sharp for image manipulation.
+- FFmpeg and FFprobe for audio and video processing.
+- PDF-lib or equivalent for PDF operations.
+- PDF.js for PDF previews.
+- Genuine image enhancement and background-removal providers.
+- Configurable AI transcription, speech-to-text and text-to-speech providers.
+
+Use secure object storage for production media files.
+
+All processing must be executed through properly controlled server-side workers where appropriate.
+
+Do not expose processing engines, API credentials or privileged operations to the browser.
+
+## Architecture requirements
+
+- Separate frontend, backend, database and worker responsibilities.
+- Use modular controllers, services, routes and repositories.
+- Implement centralized error handling.
+- Use database migrations.
+- Provide configuration through environment variables.
+- Implement structured logging.
+- Provide API documentation.
+- Support development, staging and production environments.
+
+Maintain a clean, maintainable and extensible codebase.
+
+---
+
+# 3. PRESERVE AND IMPROVE THE EXISTING DESIGN
+
+Use the supplied MediaFlow landing-page screenshot as the primary visual reference.
+
+Preserve:
+
+- Logo and brand identity.
+- White and light-blue backgrounds.
+- Strong blue gradient CTA buttons.
+- Navy typography.
+- Soft shadows and rounded cards.
+- Hero section and central conversion panel.
+- Feature cards.
+- Three-step workflow section.
+- Voluntary donation section.
+- Testimonials.
+- Footer layout.
+- Light and dark themes.
+
+Improve visual consistency without radically changing the original design.
+
+Every page must use the same:
+
+- Typography system.
+- Color variables.
+- Buttons.
+- Forms.
+- Navigation.
+- Cards.
+- Modal components.
+- Tables.
+- Notification system.
+- Loading indicators.
+- Responsive spacing.
+
+Create a reusable global design system.
+
+Ensure the interface works professionally on desktop, tablets and mobile phones.
+
+---
+
+# 4. COMPLETE PUBLIC WEBSITE AND MEDIA MODULES
+
+Implement and fully connect the following pages.
+
+## 4.1 Home / Overview
+
+Provide:
+
+- Professional landing page.
+- Hero section.
+- Global tool search.
+- Featured tools.
+- Tool categories.
+- Quick-start actions.
+- Recent activity.
+- Current processing jobs.
+- Saved tools.
+- Storage information where applicable.
+- System status.
+- Latest announcements.
+- Help links.
+- Donation CTA.
+- Testimonials.
+- Configurable homepage sections.
+
+All homepage content must be editable from the administration dashboard.
+
+## 4.2 YouTube and Online Media Tools
+
+Implement:
+
+- YouTube URL validation.
+- Metadata retrieval through permitted integrations.
+- Authorized media imports.
+- User-owned media uploads.
+- Format options where legally and technically supported.
+- Processing eligibility messages.
+- Job tracking.
+- Cancellation and retry.
+- Download management.
+- Processing history.
+
+Respect copyright, platform terms, DRM and access restrictions.
+
+Never implement unauthorized downloading or bypass platform restrictions.
+
+Where direct YouTube processing is unavailable, offer an authorized file upload workflow.
+
+## 4.3 Image Studio
+
+Implement actual image-processing functionality:
+
+- Image resizing.
+- Image compression.
+- JPEG conversion.
+- PNG conversion.
+- WebP conversion.
+- Image cropping.
+- Image rotation.
+- Image flipping.
+- Brightness adjustment.
+- Contrast adjustment.
+- Saturation adjustment.
+- Sharpening.
+- Noise reduction.
+- Image optimization.
+- Metadata inspection.
+- Metadata removal.
+- Batch processing.
+- Before-and-after comparison.
+- Individual downloads.
+- ZIP downloads.
+- Image enhancement using a genuine provider.
+- Image upscaling where supported.
+- Background removal using a genuine segmentation engine.
+
+Validate file signatures, dimensions, MIME types and file sizes.
+
+Preserve original files unless the user explicitly chooses to replace them.
+
+## 4.4 Audio Studio
+
+Implement:
+
+- MP3 conversion.
+- WAV conversion.
+- M4A conversion where supported.
+- OGG conversion where supported.
+- Audio trimming.
+- Audio merging.
+- Audio compression.
+- Bitrate selection.
+- Volume adjustment.
+- Audio normalization.
+- Fade-in and fade-out.
+- Audio metadata.
+- Waveform preview.
+- Playback.
+- Batch processing.
+- Download management.
+
+Only display formats supported by the actual processing engine.
+
+## 4.5 Video Studio
+
+Implement:
+
+- MP4 conversion.
+- WebM conversion.
+- Supported codec conversion.
+- Video compression.
+- Video resolution selection.
+- Video trimming.
+- Frame extraction.
+- Thumbnail creation.
+- Audio extraction.
+- GIF creation.
+- Video metadata.
+- Aspect-ratio adjustment.
+- Video orientation correction.
+- Batch processing where resources permit.
+- Processing progress.
+- Cancellation.
+- Retry.
+- Download management.
+
+Use FFmpeg with resource restrictions and isolated processing workers.
+
+## 4.6 Document Studio
+
+Implement:
+
+- Merge PDF documents.
+- Split PDFs.
+- Extract PDF pages.
+- Reorder PDF pages.
+- Rotate PDF pages.
+- Compress PDFs.
+- Images to PDF.
+- PDF pages to images.
+- PDF metadata inspection.
+- Watermark insertion.
+- Page numbering.
+- Downloadable output.
+
+Only advertise OCR and advanced document conversion when a real engine is integrated.
+
+## 4.7 Creator Tools
+
+Implement:
+
+- YouTube thumbnail generator.
+- Facebook image presets.
+- Instagram image presets.
+- LinkedIn graphics.
+- TikTok graphics.
+- Custom canvas dimensions.
+- Profile image presets.
+- Cover image presets.
+- Image resizing.
+- Aspect-ratio presets.
+- Safe-area guides.
+- Image compression.
+- Brand asset library.
+- Saved templates.
+- Downloadable designs.
+
+Make social-platform dimensions configurable from the admin dashboard.
+
+## 4.8 AI Tools
+
+Implement genuine provider-backed AI features:
+
+- Audio transcription.
+- Speech-to-text.
+- Subtitle generation.
+- Subtitle editing.
+- SRT export.
+- VTT export.
+- Text-to-speech.
+- Language selection.
+- Speaker identification where supported.
+- AI-assisted image enhancement.
+- AI image restoration.
+- Transcript downloads.
+
+Allow administrators to configure providers and API credentials securely.
+
+Display provider availability, limitations and processing costs where appropriate.
+
+Require consent before transferring user media to external AI providers.
+
+Never expose API keys in frontend JavaScript.
+
+---
+
+# 5. COMPLETE USER WORKSPACE
+
+Create a fully functional workspace for registered users.
+
+Features:
+
+- User profile.
+- File library.
+- Project management.
+- Folder creation.
+- File uploads.
+- File previews.
+- File renaming.
+- File deletion.
+- File-type filters.
+- File-size information.
+- Date filters.
+- Bulk selection.
+- Bulk deletion.
+- Recent files.
+- Saved projects.
+- Favourite tools.
+- Saved processing presets.
+- Storage usage.
+- Processing queue.
+- Download history.
+- Job cancellation.
+- Job retry.
+- Account data export.
+- Account deletion.
+
+Files must be private and accessible only to their legitimate owners.
+
+Implement clear storage quotas and file-retention policies.
+
+---
+
+# 6. COMPLETE ADMINISTRATION DASHBOARD
+
+This is one of the most important requirements.
+
+Develop a powerful, professional administration dashboard that gives the administrator complete control over application content, branding, modules, users, integrations and operations.
+
+The admin dashboard must have responsive sidebar navigation, a clean interface, proper tables, search, filters, charts and functional forms.
+
+## 6.1 Admin Overview
+
+Show genuine database-derived statistics:
+
+- Total registered users.
+- Active users.
+- New registrations.
+- Total processing jobs.
+- Completed jobs.
+- Failed jobs.
+- Jobs currently processing.
+- Most-used tools.
+- Image-processing statistics.
+- Audio-processing statistics.
+- Video-processing statistics.
+- Document-processing statistics.
+- AI usage.
+- Total storage consumption.
+- Processing queue health.
+- Provider health.
+- Donation statistics based on verified records.
+- Recent administrative activities.
+- System notifications.
+- Security alerts.
+
+All statistics must be derived from actual records.
+
+Do not populate production analytics with fabricated numbers.
+
+## 6.2 Website and CMS Management
+
+Create a full content management system.
+
+Administrators must be able to:
+
+- Create new pages.
+- Edit existing pages.
+- Delete pages.
+- Duplicate pages.
+- Publish pages.
+- Unpublish pages.
+- Schedule publication.
+- Preview pages.
+- Manage page sections.
+- Edit headings.
+- Edit descriptions.
+- Edit text and buttons.
+- Upload images.
+- Change banners.
+- Manage page layouts.
+- Reorder content sections.
+- Manage navigation menus.
+- Manage footer content.
+- Configure internal links.
+- Set visibility of homepage sections.
+
+Include a professional page editor with:
+
+- Page title.
+- URL slug.
+- Main content.
+- Featured image.
+- Content blocks.
+- SEO information.
+- Publication status.
+- Author.
+- Publication date.
+- Preview functionality.
+
+Do not require developers to edit HTML files every time the administrator wants to update website content.
+
+For flexible layouts, use controlled reusable content blocks rather than allowing arbitrary executable scripts.
+
+## 6.3 Branding Management
+
+Create a complete Brand Settings module.
+
+Allow administrators to manage:
+
+- Application name.
+- Short brand name.
+- Tagline.
+- Primary logo.
+- Alternative logo.
+- Dark-mode logo.
+- Favicon.
+- Application icon.
+- Brand colors.
+- Primary button color.
+- Secondary color.
+- Background colors.
+- Typography preferences.
+- Default theme.
+- Footer brand information.
+- Contact details.
+- Social media links.
+- Copyright notice.
+
+Allow uploading and previewing logos and favicon files.
+
+The administrator should be able to change branding without modifying source code.
+
+Validate image formats, dimensions and file sizes.
+
+Persist branding settings in the database and load them dynamically across all public pages.
+
+## 6.4 SEO Management
+
+Create a dedicated SEO management section.
+
+Allow the administrator to manage SEO for every public page and module landing page.
+
+Include:
+
+- SEO title.
+- Meta description.
+- Focus keyword.
+- Canonical URL.
+- URL slug.
+- Open Graph title.
+- Open Graph description.
+- Open Graph image.
+- Twitter/X card metadata.
+- Index/noindex settings.
+- Follow/nofollow settings.
+- Robots configuration.
+- Structured data.
+- Breadcrumb settings.
+- XML sitemap configuration.
+- Robots.txt management.
+- Redirect management.
+- 301 and 302 redirects.
+- SEO preview.
+- Missing metadata reports.
+- Duplicate title detection.
+- Duplicate description detection.
+
+Generate accurate dynamic metadata for public-facing routes.
+
+Ensure that private workspaces, account pages, private files and administrative sections are not indexed.
+
+Do not generate misleading or false structured data.
+
+Allow the administrator to manage global SEO defaults and page-specific overrides.
+
+## 6.5 Module and Tool Management
+
+Create a central Tool Management module.
+
+Administrators must be able to:
+
+- Enable tools.
+- Disable tools.
+- Rename tools.
+- Edit tool descriptions.
+- Change tool icons.
+- Change categories.
+- Reorder tools.
+- Configure supported formats.
+- Configure processing limits.
+- Configure file-size limits.
+- Configure user quotas.
+- Manage processing costs.
+- Configure visibility.
+- Mark tools as featured.
+- Configure access requirements.
+- Manage maintenance messages.
+
+When a tool is disabled, update its visibility throughout the application.
+
+Prevent users from submitting jobs to unavailable tools.
+
+---
+
+# 7. DONATION MANAGEMENT AND THIRD-PARTY INTEGRATIONS
+
+Develop a complete, professional Donation Management module.
+
+The platform is free-first. Donations are voluntary and must never be required to access ordinary core services.
+
+Create a dedicated public Donate page where visitors can understand the project, see its purpose and contribute directly through verified third-party donation services.
+
+## 7.1 Public Donate Page
+
+Preserve the donation card design from the original reference.
+
+Improve it into a complete donation page with:
+
+- Donation introduction.
+- Why support MediaFlow.
+- Hosting and infrastructure explanation.
+- Maintenance and development information.
+- Suggested donation amounts.
+- Custom donation amount.
+- One-time giving information.
+- Recurring giving where supported.
+- Secure donation form integration.
+- Donation campaign information.
+- Payment provider branding.
+- Frequently asked donation questions.
+- Thank-you section.
+- Donation confirmation status.
+
+Display appropriate currency and contribution information supplied by the configured provider.
+
+Do not invent payment details or claim a payment has succeeded without verification.
+
+## 7.2 Donorbox Integration
+
+Implement a configurable Donorbox integration.
+
+Administrators should be able to configure:
+
+- Enable/disable Donorbox.
+- Campaign name.
+- Campaign URL.
+- Campaign identifier where applicable.
+- Official donation embed code using a validated provider-specific template.
+- Hosted donation page URL.
+- Embedded form mode.
+- Pop-up form mode.
+- Donate button mode.
+- Default donation interval where supported.
+- Suggested donation amounts.
+- Display text.
+- Return/thank-you destination.
+- Provider status.
+
+Follow the latest official Donorbox documentation.
+
+Where API access is enabled, configure the API connection using secure server-side credentials.
+
+Support verified webhook events such as successful donation events.
+
+Implement:
+
+- Webhook endpoint.
+- Signature/authenticity verification according to the provider's current documentation.
+- Event validation.
+- Idempotency.
+- Duplicate event prevention.
+- Donation record creation.
+- Donation status updates.
+- Secure logging.
+- Webhook error handling.
+- Provider health monitoring.
+
+Never trust a browser redirect as proof of payment.
+
+Never store or process card details directly.
+
+## 7.3 GoFundMe / GoFundMe Pro Integration
+
+Provide a separate GoFundMe integration configuration.
+
+Support:
+
+- Public campaign URL.
+- Campaign title.
+- Campaign description.
+- Campaign image.
+- External donation button.
+- Hosted campaign redirect.
+- Enable/disable option.
+- Display position.
+
+For GoFundMe Pro, provide an API integration adapter only when the organization has approved developer access and the relevant API capabilities are confirmed.
+
+Do not invent an API endpoint or pretend that a standard GoFundMe campaign has API functionality that has not been verified.
+
+Where API access is unavailable, the application must still support a professional external campaign link.
+
+## 7.4 Donation Provider Management
+
+Create a dedicated admin screen where the administrator can:
+
+- Select the active donation provider.
+- Configure provider settings.
+- Configure campaign links.
+- Preview the Donate page.
+- Configure donation presentation.
+- Enable or disable payment methods.
+- Configure supported currencies.
+- Configure suggested amounts.
+- Set thank-you content.
+- View integration health.
+- Review webhook delivery events.
+- Test provider connectivity.
+- Save configuration changes.
+
+Allow multiple providers to be configured while controlling which one is displayed as the primary donation option.
+
+Never expose private API keys or secrets in frontend HTML, browser storage or public API responses.
+
+Store credentials in secure server-side configuration or a secrets manager.
+
+## 7.5 Donation Records and Reporting
+
+Create a donation administration area.
+
+Display:
+
+- Donation reference.
+- Provider.
+- External transaction identifier.
+- Donor name where provided and permitted.
+- Amount.
+- Currency.
+- Donation frequency.
+- Donation date.
+- Verification status.
+- Campaign.
+- Provider fees where available.
+- Net amount where available.
+
+Support:
+
+- Search.
+- Filters.
+- Date ranges.
+- Sorting.
+- Pagination.
+- CSV export.
+- Donation summaries.
+- Provider-specific reporting.
+
+Distinguish verified provider donations from manually recorded acknowledgements.
+
+Never fabricate donation transactions or payment confirmations.
+
+Protect donor privacy and restrict access to donation information by administrator role.
+
+---
+
+# 8. CONTACT MANAGEMENT
+
+Create a complete Contact Management module.
+
+Public Contact page:
+
+- Contact name.
+- Support email.
+- WhatsApp link.
+- Contact phone.
+- Portfolio or website.
+- Social media links.
+- Contact form.
+- Support instructions.
+- FAQ links.
+
+All contact information must be managed from the admin dashboard.
+
+Admin contact inbox:
+
+- View messages.
+- Search messages.
+- Filter by status.
+- View message details.
+- Mark as read.
+- Mark as unread.
+- Reply through configured email services.
+- Archive.
+- Delete.
+- Export.
+- Assign support staff.
+- Track response status.
+
+Implement spam protection, rate limiting and server-side form validation.
+
+Use configurable SMTP or a verified transactional email provider.
+
+Do not hardcode email addresses or contact information throughout the application.
+
+---
+
+# 9. CONTENT AND COMMUNICATION MANAGEMENT
+
+Create dedicated admin modules for:
+
+### Announcements
+Create, edit, schedule and publish notices.
+
+### FAQs
+Manage questions and answers, categories, visibility and ordering.
+
+### Help Centre
+Manage guides, tutorials and support documentation.
+
+### Testimonials
+Create, edit, approve, reorder and publish testimonials.
+
+### Blog / Articles
+Manage articles, authors, categories, tags, featured images and SEO.
+
+### Navigation
+Manage header navigation, dropdowns, footer links and ordering.
+
+### Footer
+Manage copyright, social media, contact information, legal links and subscription form.
+
+### Newsletter
+Manage subscriber records, consent, exports and email-provider configuration.
+
+All these modules must use database-backed persistence.
+
+---
+
+# 10. USER MANAGEMENT AND AUTHENTICATION
+
+Implement real production authentication.
+
+Features:
+
+- User registration.
+- Login.
+- Logout.
+- Password hashing with Argon2id or an equivalent secure modern algorithm.
+- Email verification.
+- Password reset.
+- Password strength validation.
+- Rate limiting.
+- Session management.
+- Secure cookies.
+- Device/session management.
+- Optional multi-factor authentication.
+- Account suspension.
+- Account deletion.
+- Data export.
+
+Implement role-based access control.
+
+Suggested roles:
+
+1. Super Administrator.
+2. Administrator.
+3. Content Manager.
+4. Support Staff.
+5. Media Processing Manager.
+6. Finance/Donation Manager.
+7. Registered User.
+8. Guest User.
+
+Implement granular permissions.
+
+A content manager must not automatically have access to financial records.
+
+A support agent must not automatically have permission to modify global security settings.
+
+A donation manager must not automatically have authority to assign administrator roles.
+
+All permission checks must occur on the server.
+
+Never rely on hiding buttons in the frontend as a security mechanism.
+
+---
+
+# 11. SYSTEM SETTINGS AND CONFIGURATION
+
+Create a System Settings section containing:
+
+- General settings.
+- Application settings.
+- Branding settings.
+- Email settings.
+- SEO settings.
+- Storage settings.
+- File upload limits.
+- Media processing limits.
+- Processing queue settings.
+- AI provider settings.
+- Payment provider settings.
+- Donation settings.
+- Security settings.
+- Session settings.
+- Cache settings.
+- Notification settings.
+- Maintenance mode.
+- Backup settings.
+- Retention policies.
+- API settings.
+
+Use sensible defaults.
+
+Validate every configuration value.
+
+Keep sensitive settings protected and masked.
+
+Implement a configuration audit trail.
+
+Provide clear warnings when required provider credentials or integrations are missing.
+
+---
+
+# 12. NOTIFICATIONS AND PROCESSING QUEUE
+
+Implement a genuine notification system.
+
+Include:
+
+- Processing started.
+- Processing completed.
+- Processing failed.
+- Download available.
+- File expiration.
+- Storage quota warnings.
+- Security notifications.
+- Account notifications.
+- Maintenance announcements.
+
+Processing jobs must support:
+
+- Queued.
+- Processing.
+- Completed.
+- Failed.
+- Cancelled.
+- Expired.
+
+Implement retry policies, cancellation where supported, job timeouts, resource limits and cleanup routines.
+
+The frontend must display actual progress where the processing worker can report it.
+
+Do not invent percentage completion values.
+
+---
+
+# 13. DATABASE DESIGN
+
+Use PostgreSQL with structured relational tables, indexes, foreign keys and appropriate constraints.
+
+Create migrations for all entities.
+
+Include at least:
+
+- users
+- roles
+- permissions
+- role_permissions
+- user_sessions
+- user_preferences
+- media_files
+- folders
+- projects
+- processing_jobs
+- job_events
+- conversion_history
+- enhancement_jobs
+- saved_presets
+- favorites
+- notifications
+- contact_messages
+- contact_replies
+- pages
+- page_sections
+- navigation_menus
+- site_settings
+- branding_settings
+- seo_metadata
+- redirects
+- announcements
+- testimonials
+- faqs
+- help_articles
+- blog_posts
+- newsletter_subscribers
+- tool_settings
+- provider_configurations
+- donation_methods
+- donations
+- donation_webhook_events
+- admin_audit_logs
+- security_events
+- system_logs
+
+Create appropriate indexes for searches, filters, reports and dashboard analytics.
+
+Use transactions for operations that must succeed or fail together.
+
+Never store large uploaded media files directly in ordinary database rows by default.
+
+Use private object storage and store file metadata and secure references.
+
+Provide:
+
+- Database migrations.
+- Initial seed data.
+- Backup and restore procedures.
+- Database health monitoring.
+
+---
+
+# 14. SECURITY AND PRIVACY
+
+Perform a complete security implementation.
+
+Include:
+
+- Strong authentication.
+- Role-based authorization.
+- Password hashing.
+- Secure session handling.
+- CSRF protection where applicable.
+- XSS prevention.
+- SQL injection prevention.
+- Parameterized queries.
+- Input validation.
+- Output encoding.
+- Rate limiting.
+- Secure HTTP headers.
+- Secure file uploads.
+- File signature verification.
+- Upload size restrictions.
+- Malware scanning where appropriate.
+- Path traversal protection.
+- Private file access.
+- Secure download URLs.
+- API authentication.
+- Webhook authenticity verification.
+- Secret management.
+- Audit logs.
+- Data retention policies.
+- Account data deletion.
+- Admin security alerts.
+
+Never execute uploaded files.
+
+Never expose API keys, database passwords or provider credentials.
+
+Never place secrets in Local Storage.
+
+Implement administrator MFA and additional security controls for privileged actions.
+
+Document privacy implications of third-party AI and payment providers.
+
+---
+
+# 15. ADMIN AUDIT LOGS AND OPERATIONAL CONTROL
+
+Track important administrative actions.
+
+Record:
+
+- Administrator identity.
+- Action performed.
+- Affected record.
+- Timestamp.
+- Relevant changes.
+- IP address where legitimately available.
+- Success or failure status.
+
+Provide an audit log search interface.
+
+Include:
+
+- Failed login events.
+- Role changes.
+- Configuration updates.
+- User suspension.
+- Donation configuration changes.
+- Content publication.
+- Tool enable/disable operations.
+- Security-related changes.
+
+Do not log passwords, API secrets, complete payment information or sensitive media contents.
+
+---
+
+# 16. LEGAL AND TRUST PAGES
+
+Implement editable pages for:
+
+- Privacy Policy.
+- Terms of Service.
+- Copyright Policy.
+- Acceptable Use Policy.
+- File Retention Policy.
+- AI Provider Disclosure.
+- Cookie and Session Information.
+- Donation Information.
+- Service Limitations.
+- Contact and Support.
+
+All pages must be manageable through the CMS.
+
+Policies must accurately describe the implemented application and its actual data processing practices.
+
+Do not generate false compliance certifications or unsupported legal claims.
+
+---
+
+# 17. PERFORMANCE AND RELIABILITY
+
+Optimize the complete application.
+
+Requirements:
+
+- Efficient frontend assets.
+- Minified production CSS and JavaScript.
+- Lazy-loaded non-critical assets.
+- Image optimization.
+- Database indexing.
+- API pagination.
+- Redis caching where appropriate.
+- Processing queue concurrency controls.
+- Upload size restrictions.
+- Efficient file streaming.
+- Automatic temporary-file cleanup.
+- Graceful error handling.
+- Health checks.
+- Monitoring.
+- Backup procedures.
+- Recovery procedures.
+
+Avoid unnecessarily loading the entire application when the user visits a specific module.
+
+Ensure that long-running media tasks do not block ordinary application requests.
+
+---
+
+# 18. PROFESSIONAL ADMIN UI/UX
+
+The admin dashboard must feel like a professional SaaS management platform.
+
+Use:
+
+- Collapsible sidebar.
+- Responsive navigation.
+- Breadcrumbs.
+- Dashboard cards.
+- Real analytics charts.
+- Data tables.
+- Search.
+- Column sorting.
+- Pagination.
+- Advanced filtering.
+- Date selection.
+- Bulk actions.
+- Confirmation dialogs.
+- Reusable forms.
+- Image upload previews.
+- Loading states.
+- Toast notifications.
+- Empty states.
+- Error states.
+- Status badges.
+- Theme switcher.
+
+All administrative modules must be connected to the actual backend.
+
+Use consistent interface patterns across every management module.
+
+The administrator must be able to perform routine site management without developer assistance.
+
+---
+
+# 19. TESTING AND QUALITY ASSURANCE
+
+Do not stop after generating code.
+
+Perform structured testing.
+
+## Functional testing
+
+Test:
+
+- All public pages.
+- All module routes.
+- Navigation.
+- Account registration.
+- Login and logout.
+- Role permissions.
+- All CRUD operations.
+- Admin dashboard.
+- CMS.
+- Branding.
+- SEO settings.
+- Donations.
+- Provider configuration.
+- Contact forms.
+- Email notifications.
+- File uploads.
+- Image processing.
+- Audio processing.
+- Video processing.
+- PDF processing.
+- AI provider failure handling.
+- Job queues.
+- File downloads.
+- User workspace.
+- Search.
+- Sorting.
+- Filters.
+- Pagination.
+- Dark mode.
+- Responsive navigation.
+
+## Security testing
+
+Test:
+
+- Unauthorized admin access.
+- Privilege escalation.
+- Cross-user file access.
+- SQL injection.
+- XSS.
+- CSRF.
+- Invalid uploads.
+- Oversized uploads.
+- Malformed media.
+- Webhook forgery.
+- Duplicate webhook events.
+- Session expiration.
+- Rate limiting.
+- Secret exposure.
+- Path traversal.
+
+## Automated testing
+
+Use appropriate tools such as:
+
+- Unit testing.
+- API integration tests.
+- End-to-end browser tests using Playwright.
+- Accessibility tests.
+- Production build checks.
+- Dependency security audits.
+
+Include actual test results and documented unresolved issues.
+
+Do not report a test as passed unless it was executed successfully.
+
+---
+
+# 20. DEPLOYMENT AND PRODUCTION HANDOVER
+
+Provide a complete deployment-ready project.
+
+Include:
+
+- Frontend source.
+- Backend source.
+- Database migrations.
+- Seed scripts.
+- Media processing workers.
+- Tailwind build configuration.
+- Environment configuration example.
+- Docker configuration where appropriate.
+- Production startup instructions.
+- Database setup instructions.
+- Storage setup.
+- Queue setup.
+- Provider setup.
+- Backup instructions.
+- Monitoring instructions.
+- Troubleshooting documentation.
+- API documentation.
+- Admin user provisioning instructions.
+
+Provide a secure `.env.example` containing variable names and placeholders only.
+
+Do not include real credentials.
+
+Support clean installation on a fresh server.
+
+Document the necessary infrastructure and external provider subscriptions.
+
+Provide a development setup and a production deployment guide.
+
+---
+
+# 21. PROJECT DELIVERY AND IMPLEMENTATION RULES
+
+Follow this implementation order:
+
+### Phase 1: Existing Project Audit
+Inspect every file, route, JavaScript module, CSS file and existing component.
+
+Identify:
+- Existing functionality.
+- Broken functionality.
+- Incomplete modules.
+- Mock data.
+- Security issues.
+- Database requirements.
+- Missing integrations.
+
+Produce a concise technical audit before changing the architecture.
+
+### Phase 2: Architecture and Foundation
+Build the backend, database, authentication, API structure, file storage, processing queue and reusable frontend components.
+
+### Phase 3: User-Facing Application
+Complete all public pages and media-processing modules.
+
+### Phase 4: User Accounts and Workspace
+Implement registration, profiles, projects, files, history, favorites and notifications.
+
+### Phase 5: Administration CMS
+Implement all administrative management modules, including page editing, branding, SEO, navigation, contact information and tool configuration.
+
+### Phase 6: Donations and Integrations
+Implement Donorbox and GoFundMe-compatible integration workflows, verification, webhooks, provider configuration and donation management.
+
+### Phase 7: Security and Optimization
+Complete security testing, performance optimization, monitoring and backups.
+
+### Phase 8: Testing and Release
+Run the complete test suite, resolve defects and prepare production deployment.
+
+Do not simply create empty pages for these phases. Implement actual workflows and connect all operations to the database and processing services.
+
+---
+
+# 22. STRICT ACCEPTANCE CRITERIA
+
+The project is not considered complete merely because:
+
+- The homepage looks attractive.
+- The admin dashboard has been designed.
+- Buttons respond to clicks.
+- Statistics appear on screen.
+- A form displays a success message.
+- A donation button redirects somewhere.
+- A processing animation is visible.
+- Data is temporarily stored in browser memory.
+
+A feature is complete only when its entire workflow works.
+
+For example:
+
+IMAGE PROCESSING:
+Upload → Validate → Process → Save result → Preview → Download → Record history.
+
+DONATIONS:
+Configure provider → Display verified donation interface → Donor completes provider checkout → Receive and verify provider event → Record donation → Update legitimate reports.
+
+CMS:
+Create page → Save to database → Publish → Generate correct public route → Display correct metadata → Update navigation where configured.
+
+USER MANAGEMENT:
+Register → Verify email → Authenticate → Enforce permissions → Manage personal files → Export or delete account data.
+
+ADMINISTRATION:
+Authenticate → Check permissions → Perform operation → Validate input → Persist changes → Record audit event → Update public interface.
+
+If an external provider requires account approval, credentials, a subscription or manual verification, complete everything possible and clearly document the remaining external dependency. Never pretend the integration is active before it has been tested using real provider credentials.
+
+---
+
+# 23. FINAL EXPECTATION
+
+Deliver a polished, complete MediaFlow production application.
+
+The final platform should be:
+
+- Professionally designed.
+- Functionally complete.
+- Fully responsive.
+- Database-driven.
+- Secure.
+- SEO-ready.
+- Fast.
+- Maintainable.
+- Scalable.
+- Easy to administer.
+- Ready for verified third-party integrations.
+- Ready for production deployment once external credentials, infrastructure and domain configuration are supplied.
+
+Most importantly, the administrator must have comprehensive control of the website, including branding, logo, favicon, colors, page content, module descriptions, SEO, donation settings, provider configurations, contact details, footer, navigation, FAQs, announcements and other editable content.
+
+Do not remove existing useful features.
+
+Do not create a different product.
+
+Do not downgrade the existing visual design.
+
+Do not leave decorative controls or non-functional modules.
+
+Do not use fake data to represent real operational activity.
+
+Do not expose secrets or sensitive user information.
+
+**Build the actual application, not merely a prototype, UI concept or feature demonstration.**
+
+At the end, provide:
+
+1. The complete updated source code.
+2. Database schema and migrations.
+3. Environment configuration template.
+4. Installation and deployment guide.
+5. Administrator setup guide.
+6. Donation integration configuration guide.
+7. API documentation.
+8. Automated test results.
+9. A feature-completion report.
+10. A list of any genuinely outstanding external dependencies.
+
+Only mark features as production-ready when their complete implementation, integration and testing have been demonstrated.
